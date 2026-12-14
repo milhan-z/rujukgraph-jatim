@@ -1,0 +1,29 @@
+kode,nama,kelas,kepemilikan,kode_lokasi,status_kelas,kanker,jantung,stroke,uronefrologi,kia
+RS01,RSUD Dr. Soetomo,A,Pemprov,35.78.08.1003,media,4,4,4,4,4
+RS02,RS Kemenkes Surabaya,A,Kemenkes,35.78.15.1002,perlu_cek,3,3,3,3,3
+RS03,RSPAL dr. Ramelan,A,TNI AL,35.78.04.1002,media,,,,,
+RS04,RSUD dr. Mohamad Soewandhie,A,Pemkot,35.78.11.1005,media,,,,,
+RS05,RSUD Bhakti Dharma Husada,B,Pemkot,35.78.19.1003,media,2,2,2,2,2
+RS06,RSUD Haji Provinsi Jawa Timur,B,Pemprov,35.78.09.1003,perlu_cek,,,,,
+RS07,RS Universitas Airlangga,B,PTN,35.78.26.1001,perlu_cek,,,,,
+RS08,RS Islam Jemursari,B,Swasta,35.78.02.1004,perlu_cek,,,,,
+RS09,RS Al-Irsyad Surabaya,C,Swasta,35.78.16,perlu_cek,,,,,
+RS10,RS Wiyung Sejahtera,C,Swasta,35.78.20,perlu_cek,,,,,
+RS11,RS Bhakti Rahayu Surabaya,C,Swasta,35.78.22.1004,perlu_cek,,,,,
+RS12,RSUD Eka Candrarini,C,Pemkot,35.78.03.1006,perlu_cek,,,,,
+RS13,RSUD R.T. Notopuro Sidoarjo,B,Pemkab,35.15.08,perlu_cek,2,2,2,2,3
+RS14,RSUD Sidoarjo Barat,C,Pemkab,35.15.11,perlu_cek,,,,,
+RS15,RS Siti Khodijah Muhammadiyah Sepanjang,C,Swasta,35.15.13.1020,perlu_cek,,,,,
+RS16,RS Islam Siti Hajar Sidoarjo,C,Swasta,35.15.08,perlu_cek,,,,,
+RS17,RSUD Ibnu Sina Gresik,B,Pemkab,35.25.14.2005,perlu_cek,2,2,2,2,2
+RS18,RS Petrokimia Gresik,C,Swasta,35.25.16,perlu_cek,,,,,
+RS19,RS Muhammadiyah Gresik,C,Swasta,35.25.16.1011,perlu_cek,,,,,
+RS20,RSUD Dr. Saiful Anwar,A,Pemprov,35.73.02,media,3,3,3,4,4
+RS21,RSUD Kota Malang,C,Pemkot,35.73.03.1003,perlu_cek,2,2,2,2,2
+RS22,RS Lavalette,B,BUMN,35.73.02.1002,perlu_cek,,,,,
+RS23,RSI Universitas Islam Malang,C,Swasta,35.73.05.1004,perlu_cek,,,,,
+RS24,RSUD dr. Iskak Tulungagung,A,Pemkab,35.04.03.2010,media,2,2,2,2,2
+RS25,RSUD dr. Karneni Campurdarat,D,Pemkab,35.04.16.2005,perlu_cek,,,,,
+RS26,RS Bhayangkara Tulungagung,C,Polri,35.04.01,perlu_cek,,,,,
+RS27,RS Islam Orpeha Tulungagung,D,Swasta,35.04.01,perlu_cek,,,,,
+RS28,RS Era Medika Ngunut,D,Swasta,35.04.11.2011,perlu_cek,,,,,

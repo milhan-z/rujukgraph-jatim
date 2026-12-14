@@ -18,6 +18,7 @@ Simulasi rujukan JKN **berjenjang vs berbasis kompetensi** di lima kab/kota Jawa
 | `03_Graph/` | Data CSV (`data/`, `data_sumber/`), skrip `cek_data.py`, `buat_data.py`, `muat_neo4j.py`, `hitung_graf.py`, `uji_sensitivitas.py`, Cypher lengkap, kueri vital, dump Neo4j. Penjelasan tiap CSV: `03_Graph/DAFTAR_DATA.md` |
 | `04_Aplikasi/` | Backend FastAPI (`app.py`, `db.py`, `kueri.py`), frontend React + Vite (`frontend/`), hasil build (`static/`) |
 | `deploy_vercel/` | Versi yang di-deploy ke Vercel (fungsi Python di `api/`, frontend di `src/`) |
+| `07_Data_Sumber/` | Data mentah dari sumber resmi/publik (wilayah, koordinat) dan hasil ekstraksi CSV dari lampiran PDF |
 | `06_Riset_dan_Paper/` | Daftar pustaka dan bahan riset |
 | `README.txt` | Panduan lengkap cara menjalankan |
 

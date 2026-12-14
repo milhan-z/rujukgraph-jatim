@@ -1,0 +1,638 @@
+id,kasus,skema,tanggal,status,dari,ke,pasien,icd10,lanjutan_dari,alasan,selang_hari,alasan_lanjutan
+RJ0001,K001,berjenjang,2026-10-21,diterima,1033321,RS11,PS001,O44.1,,,,
+RJ0002,K001,berjenjang,2026-10-28,diterima,RS11,RS08,PS001,O44.1,RJ0001,,7,strata tidak sesuai
+RJ0003,K001,berjenjang,2026-10-30,dialihkan,RS08,RS03,PS001,O44.1,RJ0002,kapasitas penuh,2,strata tidak sesuai
+RJ0004,K001,berjenjang,2026-11-01,diterima,RS08,RS03,PS001,O44.1,RJ0003,,2,kapasitas penuh
+RJ0005,K001,kompetensi,2026-10-21,diterima,1033321,RS01,PS001,O44.1,,,,
+RJ0006,K002,berjenjang,2026-09-08,ditolak,1033307,RS11,PS002,C20,,alat tidak tersedia,,
+RJ0007,K002,berjenjang,2026-09-11,diterima,1033307,RS11,PS002,C20,RJ0006,,3,alat tidak tersedia
+RJ0008,K002,berjenjang,2026-09-17,diterima,RS11,RS08,PS002,C20,RJ0007,,6,strata tidak sesuai
+RJ0009,K002,berjenjang,2026-09-20,diterima,RS08,RS03,PS002,C20,RJ0008,,3,strata tidak sesuai
+RJ0010,K002,kompetensi,2026-09-08,diterima,1033307,RS02,PS002,C20,,,,
+RJ0011,K003,berjenjang,2026-07-28,diterima,SDA02,RS16,PS003,O44.1,,,,
+RJ0012,K003,berjenjang,2026-08-03,dialihkan,RS16,RS13,PS003,O44.1,RJ0011,dokter tidak tersedia,6,strata tidak sesuai
+RJ0013,K003,berjenjang,2026-08-05,diterima,RS16,RS13,PS003,O44.1,RJ0012,,2,dokter tidak tersedia
+RJ0014,K003,kompetensi,2026-07-28,diterima,SDA02,RS13,PS003,O44.1,,,,
+RJ0015,K004,berjenjang,2026-07-01,diterima,1033331,RS09,PS004,E11.5,,,,
+RJ0016,K004,kompetensi,2026-07-01,diterima,1033331,RS09,PS004,E11.5,,,,
+RJ0017,K005,berjenjang,2026-08-12,diterima,1033309,RS10,PS005,A91,,,,
+RJ0018,K005,kompetensi,2026-08-12,diterima,1033309,RS10,PS005,A91,,,,
+RJ0019,K006,berjenjang,2026-09-14,diterima,1032477,RS26,PS006,C20,,,,
+RJ0020,K006,berjenjang,2026-09-17,diterima,RS26,RS24,PS006,C20,RJ0019,,3,strata tidak sesuai
+RJ0021,K006,berjenjang,2026-09-23,diterima,RS24,RS20,PS006,C20,RJ0020,,6,strata tidak sesuai
+RJ0022,K006,kompetensi,2026-09-14,diterima,1032477,RS20,PS006,C20,,,,
+RJ0023,K007,berjenjang,2026-07-23,diterima,1032493,RS26,PS007,O14.1,,,,
+RJ0024,K007,berjenjang,2026-07-24,diterima,RS26,RS24,PS007,O14.1,RJ0023,,1,strata tidak sesuai
+RJ0025,K007,kompetensi,2026-07-23,diterima,1032493,RS20,PS007,O14.1,,,,
+RJ0026,K008,berjenjang,2026-07-19,diterima,SDA06,RS14,PS008,K80.2,,,,
+RJ0027,K008,kompetensi,2026-07-19,diterima,SDA06,RS14,PS008,K80.2,,,,
+RJ0028,K009,berjenjang,2026-10-04,diterima,1033317,RS11,PS009,C53.9,,,,
+RJ0029,K009,berjenjang,2026-10-13,diterima,RS11,RS08,PS009,C53.9,RJ0028,,9,strata tidak sesuai
+RJ0030,K009,berjenjang,2026-10-19,ditolak,RS08,RS03,PS009,C53.9,RJ0029,kapasitas penuh,6,strata tidak sesuai
+RJ0031,K009,berjenjang,2026-10-22,diterima,RS08,RS03,PS009,C53.9,RJ0030,,3,kapasitas penuh
+RJ0032,K009,kompetensi,2026-10-04,diterima,1033317,RS01,PS009,C53.9,,,,
+RJ0033,K010,berjenjang,2026-07-26,diterima,1033336,RS09,PS010,K80.2,,,,
+RJ0034,K010,kompetensi,2026-07-26,dialihkan,1033336,RS02,PS010,K80.2,,kapasitas penuh,,
+RJ0035,K010,kompetensi,2026-07-26,diterima,1033336,RS01,PS010,K80.2,RJ0034,,0,kapasitas penuh
+RJ0036,K011,berjenjang,2026-08-17,diterima,1033250,RS23,PS011,E11.9,,,,
+RJ0037,K011,kompetensi,2026-08-17,diterima,1033250,RS22,PS011,E11.9,,,,
+RJ0038,K012,berjenjang,2026-09-14,diterima,SDA02,RS16,PS012,K40.9,,,,
+RJ0039,K012,kompetensi,2026-09-14,diterima,SDA02,RS13,PS012,K40.9,,,,
+RJ0040,K013,berjenjang,2026-07-02,diterima,1033321,RS11,PS013,N18.5,,,,
+RJ0041,K013,berjenjang,2026-07-11,diterima,RS11,RS08,PS013,N18.5,RJ0040,,9,strata tidak sesuai
+RJ0042,K013,kompetensi,2026-07-02,diterima,1033321,RS01,PS013,N18.5,,,,
+RJ0043,K014,berjenjang,2026-08-13,diterima,1033305,RS10,PS014,I21.9,,,,
+RJ0044,K014,berjenjang,2026-08-16,diterima,RS10,RS08,PS014,I21.9,RJ0043,,3,strata tidak sesuai
+RJ0045,K014,berjenjang,2026-08-23,dialihkan,RS08,RS03,PS014,I21.9,RJ0044,kapasitas penuh,7,strata tidak sesuai
+RJ0046,K014,berjenjang,2026-08-24,diterima,RS08,RS03,PS014,I21.9,RJ0045,,1,kapasitas penuh
+RJ0047,K014,kompetensi,2026-08-13,diterima,1033305,RS01,PS014,I21.9,,,,
+RJ0048,K015,berjenjang,2026-09-12,diterima,1033131,RS18,PS015,C50.9,,,,
+RJ0049,K015,berjenjang,2026-09-21,diterima,RS18,RS17,PS015,C50.9,RJ0048,,9,strata tidak sesuai
+RJ0050,K015,berjenjang,2026-09-28,diterima,RS17,RS02,PS015,C50.9,RJ0049,,7,strata tidak sesuai
+RJ0051,K015,kompetensi,2026-09-12,dialihkan,1033131,RS02,PS015,C50.9,,kapasitas penuh,,
+RJ0052,K015,kompetensi,2026-09-12,diterima,1033131,RS01,PS015,C50.9,RJ0051,,0,kapasitas penuh
+RJ0053,K016,berjenjang,2026-07-24,diterima,KL03,RS18,PS016,C34.9,,,,
+RJ0054,K016,berjenjang,2026-07-26,diterima,RS18,RS17,PS016,C34.9,RJ0053,,2,strata tidak sesuai
+RJ0055,K016,berjenjang,2026-08-03,diterima,RS17,RS02,PS016,C34.9,RJ0054,,8,strata tidak sesuai
+RJ0056,K016,kompetensi,2026-07-24,diterima,KL03,RS02,PS016,C34.9,,,,
+RJ0057,K017,berjenjang,2026-10-03,diterima,1032474,RS26,PS017,E11.5,,,,
+RJ0058,K017,kompetensi,2026-10-03,diterima,1032474,RS26,PS017,E11.5,,,,
+RJ0059,K018,berjenjang,2026-10-01,diterima,KL01,RS11,PS018,I50.0,,,,
+RJ0060,K018,berjenjang,2026-10-06,diterima,RS11,RS08,PS018,I50.0,RJ0059,,5,strata tidak sesuai
+RJ0061,K018,kompetensi,2026-10-01,diterima,KL01,RS01,PS018,I50.0,,,,
+RJ0062,K019,berjenjang,2026-10-26,diterima,1033114,RS18,PS019,J18.0,,,,
+RJ0063,K019,kompetensi,2026-10-26,diterima,1033114,RS17,PS019,J18.0,,,,
+RJ0064,K020,berjenjang,2026-10-22,diterima,KL03,RS18,PS020,I50.0,,,,
+RJ0065,K020,berjenjang,2026-10-28,diterima,RS18,RS17,PS020,I50.0,RJ0064,,6,strata tidak sesuai
+RJ0066,K020,kompetensi,2026-10-22,diterima,KL03,RS17,PS020,I50.0,,,,
+RJ0067,K021,berjenjang,2026-07-20,diterima,1032840,RS16,PS021,C20,,,,
+RJ0068,K021,berjenjang,2026-07-27,diterima,RS16,RS13,PS021,C20,RJ0067,,7,strata tidak sesuai
+RJ0069,K021,berjenjang,2026-07-31,diterima,RS13,RS03,PS021,C20,RJ0068,,4,strata tidak sesuai
+RJ0070,K021,kompetensi,2026-07-20,diterima,1032840,RS02,PS021,C20,,,,
+RJ0071,K022,berjenjang,2026-08-07,diterima,SDA06,RS16,PS022,C20,,,,
+RJ0072,K022,berjenjang,2026-08-16,diterima,RS16,RS13,PS022,C20,RJ0071,,9,strata tidak sesuai
+RJ0073,K022,berjenjang,2026-08-18,dialihkan,RS13,RS03,PS022,C20,RJ0072,kapasitas penuh,2,strata tidak sesuai
+RJ0074,K022,berjenjang,2026-08-21,diterima,RS13,RS03,PS022,C20,RJ0073,,3,kapasitas penuh
+RJ0075,K022,kompetensi,2026-08-07,diterima,SDA06,RS01,PS022,C20,,,,
+RJ0076,K023,berjenjang,2026-10-02,diterima,1033339,RS11,PS023,C34.9,,,,
+RJ0077,K023,berjenjang,2026-10-04,diterima,RS11,RS08,PS023,C34.9,RJ0076,,2,strata tidak sesuai
+RJ0078,K023,berjenjang,2026-10-10,diterima,RS08,RS03,PS023,C34.9,RJ0077,,6,strata tidak sesuai
+RJ0079,K023,kompetensi,2026-10-02,diterima,1033339,RS02,PS023,C34.9,,,,
+RJ0080,K024,berjenjang,2026-07-04,diterima,1033283,RS11,PS024,I61.9,,,,
+RJ0081,K024,berjenjang,2026-07-05,diterima,RS11,RS08,PS024,I61.9,RJ0080,,1,strata tidak sesuai
+RJ0082,K024,berjenjang,2026-07-06,ditolak,RS08,RS03,PS024,I61.9,RJ0081,kapasitas penuh,1,strata tidak sesuai
+RJ0083,K024,berjenjang,2026-07-08,diterima,RS08,RS03,PS024,I61.9,RJ0082,,2,kapasitas penuh
+RJ0084,K024,kompetensi,2026-07-04,diterima,1033283,RS01,PS024,I61.9,,,,
+RJ0085,K025,berjenjang,2026-10-04,diterima,KL03,RS18,PS025,I63.9,,,,
+RJ0086,K025,berjenjang,2026-10-07,diterima,RS18,RS17,PS025,I63.9,RJ0085,,3,strata tidak sesuai
+RJ0087,K025,kompetensi,2026-10-04,diterima,KL03,RS17,PS025,I63.9,,,,
+RJ0088,K026,berjenjang,2026-09-03,diterima,1032468,RS25,PS026,E11.9,,,,
+RJ0089,K026,kompetensi,2026-09-03,dialihkan,1032468,RS25,PS026,E11.9,,dokter tidak tersedia,,
+RJ0090,K026,kompetensi,2026-09-03,diterima,1032468,RS26,PS026,E11.9,RJ0089,,0,dokter tidak tersedia
+RJ0091,K027,berjenjang,2026-10-16,diterima,1032464,RS26,PS027,E11.5,,,,
+RJ0092,K027,kompetensi,2026-10-16,diterima,1032464,RS26,PS027,E11.5,,,,
+RJ0093,K028,berjenjang,2026-09-01,diterima,1033305,RS10,PS028,A91,,,,
+RJ0094,K028,kompetensi,2026-09-01,diterima,1033305,RS10,PS028,A91,,,,
+RJ0095,K029,berjenjang,2026-09-13,dialihkan,1033299,RS11,PS029,N20.0,,dokter tidak tersedia,,
+RJ0096,K029,berjenjang,2026-09-16,diterima,1033299,RS11,PS029,N20.0,RJ0095,,3,dokter tidak tersedia
+RJ0097,K029,berjenjang,2026-09-19,diterima,RS11,RS08,PS029,N20.0,RJ0096,,3,strata tidak sesuai
+RJ0098,K029,kompetensi,2026-09-13,diterima,1033299,RS01,PS029,N20.0,,,,
+RJ0099,K030,berjenjang,2026-07-23,diterima,SDA02,RS16,PS030,N20.0,,,,
+RJ0100,K030,berjenjang,2026-07-29,diterima,RS16,RS13,PS030,N20.0,RJ0099,,6,strata tidak sesuai
+RJ0101,K030,kompetensi,2026-07-23,diterima,SDA02,RS13,PS030,N20.0,,,,
+RJ0102,K031,berjenjang,2026-09-11,diterima,1033283,RS11,PS031,E11.9,,,,
+RJ0103,K031,kompetensi,2026-09-11,diterima,1033283,RS08,PS031,E11.9,,,,
+RJ0104,K032,berjenjang,2026-10-13,diterima,1032479,RS26,PS032,I21.9,,,,
+RJ0105,K032,berjenjang,2026-10-22,ditolak,RS26,RS24,PS032,I21.9,RJ0104,kapasitas penuh,9,strata tidak sesuai
+RJ0106,K032,berjenjang,2026-10-23,diterima,RS26,RS24,PS032,I21.9,RJ0105,,1,kapasitas penuh
+RJ0107,K032,berjenjang,2026-10-25,diterima,RS24,RS20,PS032,I21.9,RJ0106,,2,strata tidak sesuai
+RJ0108,K032,kompetensi,2026-10-13,diterima,1032479,RS20,PS032,I21.9,,,,
+RJ0109,K033,berjenjang,2026-10-08,diterima,1033123,RS18,PS033,J18.0,,,,
+RJ0110,K033,kompetensi,2026-10-08,diterima,1033123,RS17,PS033,J18.0,,,,
+RJ0111,K034,berjenjang,2026-10-13,diterima,1033283,RS11,PS034,J18.0,,,,
+RJ0112,K034,kompetensi,2026-10-13,diterima,1033283,RS08,PS034,J18.0,,,,
+RJ0113,K035,berjenjang,2026-09-07,diterima,1033307,RS10,PS035,K40.9,,,,
+RJ0114,K035,kompetensi,2026-09-07,diterima,1033307,RS10,PS035,K40.9,,,,
+RJ0115,K036,berjenjang,2026-07-24,diterima,1032840,RS16,PS036,I50.0,,,,
+RJ0116,K036,berjenjang,2026-07-31,diterima,RS16,RS13,PS036,I50.0,RJ0115,,7,strata tidak sesuai
+RJ0117,K036,kompetensi,2026-07-24,diterima,1032840,RS08,PS036,I50.0,,,,
+RJ0118,K037,berjenjang,2026-10-13,diterima,1033285,RS11,PS037,O44.1,,,,
+RJ0119,K037,berjenjang,2026-10-17,diterima,RS11,RS08,PS037,O44.1,RJ0118,,4,strata tidak sesuai
+RJ0120,K037,berjenjang,2026-10-21,diterima,RS08,RS03,PS037,O44.1,RJ0119,,4,strata tidak sesuai
+RJ0121,K037,kompetensi,2026-10-13,diterima,1033285,RS01,PS037,O44.1,,,,
+RJ0122,K038,berjenjang,2026-09-25,diterima,1033242,RS21,PS038,O14.1,,,,
+RJ0123,K038,kompetensi,2026-09-25,diterima,1033242,RS21,PS038,O14.1,,,,
+RJ0124,K039,berjenjang,2026-08-07,diterima,1033321,RS11,PS039,O14.1,,,,
+RJ0125,K039,berjenjang,2026-08-12,diterima,RS11,RS08,PS039,O14.1,RJ0124,,5,strata tidak sesuai
+RJ0126,K039,kompetensi,2026-08-07,diterima,1033321,RS01,PS039,O14.1,,,,
+RJ0127,K040,berjenjang,2026-07-24,diterima,1033299,RS11,PS040,I61.9,,,,
+RJ0128,K040,berjenjang,2026-07-31,diterima,RS11,RS08,PS040,I61.9,RJ0127,,7,strata tidak sesuai
+RJ0129,K040,berjenjang,2026-08-05,diterima,RS08,RS03,PS040,I61.9,RJ0128,,5,strata tidak sesuai
+RJ0130,K040,kompetensi,2026-07-24,dialihkan,1033299,RS01,PS040,I61.9,,alat tidak tersedia,,
+RJ0131,K040,kompetensi,2026-07-24,dialihkan,1033299,RS02,PS040,I61.9,RJ0130,kapasitas penuh,0,alat tidak tersedia
+RJ0132,K040,kompetensi,2026-07-24,diterima,1033299,RS20,PS040,I61.9,RJ0131,,0,kapasitas penuh
+RJ0133,K041,berjenjang,2026-10-28,diterima,SDA06,RS16,PS041,I48,,,,
+RJ0134,K041,berjenjang,2026-11-02,diterima,RS16,RS13,PS041,I48,RJ0133,,5,strata tidak sesuai
+RJ0135,K041,kompetensi,2026-10-28,diterima,SDA06,RS08,PS041,I48,,,,
+RJ0136,K042,berjenjang,2026-10-17,diterima,SDA04,RS16,PS042,N40,,,,
+RJ0137,K042,berjenjang,2026-10-22,diterima,RS16,RS13,PS042,N40,RJ0136,,5,strata tidak sesuai
+RJ0138,K042,kompetensi,2026-10-17,diterima,SDA04,RS13,PS042,N40,,,,
+RJ0139,K043,berjenjang,2026-09-29,dialihkan,1032470,RS26,PS043,E11.5,,alat tidak tersedia,,
+RJ0140,K043,berjenjang,2026-09-30,diterima,1032470,RS26,PS043,E11.5,RJ0139,,1,alat tidak tersedia
+RJ0141,K043,kompetensi,2026-09-29,diterima,1032470,RS26,PS043,E11.5,,,,
+RJ0142,K044,berjenjang,2026-09-08,diterima,1032482,RS26,PS044,C50.9,,,,
+RJ0143,K044,berjenjang,2026-09-17,diterima,RS26,RS24,PS044,C50.9,RJ0142,,9,strata tidak sesuai
+RJ0144,K044,berjenjang,2026-09-21,diterima,RS24,RS20,PS044,C50.9,RJ0143,,4,strata tidak sesuai
+RJ0145,K044,kompetensi,2026-09-08,diterima,1032482,RS20,PS044,C50.9,,,,
+RJ0146,K045,berjenjang,2026-07-24,diterima,1033285,RS11,PS045,I63.9,,,,
+RJ0147,K045,berjenjang,2026-07-29,diterima,RS11,RS08,PS045,I63.9,RJ0146,,5,strata tidak sesuai
+RJ0148,K045,kompetensi,2026-07-24,diterima,1033285,RS08,PS045,I63.9,,,,
+RJ0149,K046,berjenjang,2026-07-06,diterima,SDA08,RS14,PS046,G45.9,,,,
+RJ0150,K046,kompetensi,2026-07-06,diterima,SDA08,RS14,PS046,G45.9,,,,
+RJ0151,K047,berjenjang,2026-09-13,diterima,1032473,RS28,PS047,K40.9,,,,
+RJ0152,K047,kompetensi,2026-09-13,diterima,1032473,RS28,PS047,K40.9,,,,
+RJ0153,K048,berjenjang,2026-09-11,diterima,1033336,RS11,PS048,I21.9,,,,
+RJ0154,K048,berjenjang,2026-09-20,diterima,RS11,RS08,PS048,I21.9,RJ0153,,9,strata tidak sesuai
+RJ0155,K048,berjenjang,2026-09-28,diterima,RS08,RS03,PS048,I21.9,RJ0154,,8,strata tidak sesuai
+RJ0156,K048,kompetensi,2026-09-11,dialihkan,1033336,RS02,PS048,I21.9,,kapasitas penuh,,
+RJ0157,K048,kompetensi,2026-09-11,diterima,1033336,RS01,PS048,I21.9,RJ0156,,0,kapasitas penuh
+RJ0158,K049,berjenjang,2026-08-30,diterima,SDA02,RS16,PS049,N18.5,,,,
+RJ0159,K049,berjenjang,2026-09-05,diterima,RS16,RS13,PS049,N18.5,RJ0158,,6,strata tidak sesuai
+RJ0160,K049,kompetensi,2026-08-30,diterima,SDA02,RS13,PS049,N18.5,,,,
+RJ0161,K050,berjenjang,2026-08-02,diterima,1033285,RS11,PS050,I20.0,,,,
+RJ0162,K050,berjenjang,2026-08-07,diterima,RS11,RS08,PS050,I20.0,RJ0161,,5,strata tidak sesuai
+RJ0163,K050,berjenjang,2026-08-12,diterima,RS08,RS03,PS050,I20.0,RJ0162,,5,strata tidak sesuai
+RJ0164,K050,kompetensi,2026-08-02,diterima,1033285,RS01,PS050,I20.0,,,,
+RJ0165,K051,berjenjang,2026-09-04,diterima,KL03,RS18,PS051,I63.9,,,,
+RJ0166,K051,berjenjang,2026-09-10,diterima,RS18,RS17,PS051,I63.9,RJ0165,,6,strata tidak sesuai
+RJ0167,K051,kompetensi,2026-09-04,diterima,KL03,RS17,PS051,I63.9,,,,
+RJ0168,K052,berjenjang,2026-10-09,diterima,1032487,RS26,PS052,C53.9,,,,
+RJ0169,K052,berjenjang,2026-10-16,diterima,RS26,RS24,PS052,C53.9,RJ0168,,7,strata tidak sesuai
+RJ0170,K052,berjenjang,2026-10-17,diterima,RS24,RS20,PS052,C53.9,RJ0169,,1,strata tidak sesuai
+RJ0171,K052,kompetensi,2026-10-09,diterima,1032487,RS20,PS052,C53.9,,,,
+RJ0172,K053,berjenjang,2026-07-04,diterima,KL01,RS11,PS053,I61.9,,,,
+RJ0173,K053,berjenjang,2026-07-11,diterima,RS11,RS08,PS053,I61.9,RJ0172,,7,strata tidak sesuai
+RJ0174,K053,berjenjang,2026-07-18,ditolak,RS08,RS03,PS053,I61.9,RJ0173,kapasitas penuh,7,strata tidak sesuai
+RJ0175,K053,berjenjang,2026-07-21,diterima,RS08,RS03,PS053,I61.9,RJ0174,,3,kapasitas penuh
+RJ0176,K053,kompetensi,2026-07-04,diterima,KL01,RS01,PS053,I61.9,,,,
+RJ0177,K054,berjenjang,2026-09-29,diterima,1033110,RS19,PS054,J18.0,,,,
+RJ0178,K054,kompetensi,2026-09-29,diterima,1033110,RS19,PS054,J18.0,,,,
+RJ0179,K055,berjenjang,2026-09-09,diterima,1033250,RS23,PS055,C53.9,,,,
+RJ0180,K055,berjenjang,2026-09-10,diterima,RS23,RS22,PS055,C53.9,RJ0179,,1,strata tidak sesuai
+RJ0181,K055,berjenjang,2026-09-17,diterima,RS22,RS20,PS055,C53.9,RJ0180,,7,strata tidak sesuai
+RJ0182,K055,kompetensi,2026-09-09,dialihkan,1033250,RS20,PS055,C53.9,,alat tidak tersedia,,
+RJ0183,K055,kompetensi,2026-09-09,diterima,1033250,RS01,PS055,C53.9,RJ0182,,0,alat tidak tersedia
+RJ0184,K056,berjenjang,2026-07-09,diterima,1033299,RS11,PS056,C34.9,,,,
+RJ0185,K056,berjenjang,2026-07-17,diterima,RS11,RS08,PS056,C34.9,RJ0184,,8,strata tidak sesuai
+RJ0186,K056,berjenjang,2026-07-21,diterima,RS08,RS03,PS056,C34.9,RJ0185,,4,strata tidak sesuai
+RJ0187,K056,kompetensi,2026-07-09,diterima,1033299,RS01,PS056,C34.9,,,,
+RJ0188,K057,berjenjang,2026-07-15,diterima,1033317,RS11,PS057,O14.1,,,,
+RJ0189,K057,berjenjang,2026-07-17,diterima,RS11,RS08,PS057,O14.1,RJ0188,,2,strata tidak sesuai
+RJ0190,K057,kompetensi,2026-07-15,diterima,1033317,RS01,PS057,O14.1,,,,
+RJ0191,K058,berjenjang,2026-08-17,diterima,1033103,RS18,PS058,I63.9,,,,
+RJ0192,K058,berjenjang,2026-08-20,diterima,RS18,RS17,PS058,I63.9,RJ0191,,3,strata tidak sesuai
+RJ0193,K058,kompetensi,2026-08-17,diterima,1033103,RS08,PS058,I63.9,,,,
+RJ0194,K059,berjenjang,2026-10-09,diterima,1032482,RS26,PS059,C53.9,,,,
+RJ0195,K059,berjenjang,2026-10-12,diterima,RS26,RS24,PS059,C53.9,RJ0194,,3,strata tidak sesuai
+RJ0196,K059,berjenjang,2026-10-16,diterima,RS24,RS20,PS059,C53.9,RJ0195,,4,strata tidak sesuai
+RJ0197,K059,kompetensi,2026-10-09,diterima,1032482,RS20,PS059,C53.9,,,,
+RJ0198,K060,berjenjang,2026-07-27,diterima,1033305,RS10,PS060,I50.0,,,,
+RJ0199,K060,berjenjang,2026-08-03,diterima,RS10,RS08,PS060,I50.0,RJ0198,,7,strata tidak sesuai
+RJ0200,K060,kompetensi,2026-07-27,diterima,1033305,RS01,PS060,I50.0,,,,
+RJ0201,K061,berjenjang,2026-10-18,diterima,1033285,RS11,PS061,I21.9,,,,
+RJ0202,K061,berjenjang,2026-10-26,diterima,RS11,RS08,PS061,I21.9,RJ0201,,8,strata tidak sesuai
+RJ0203,K061,berjenjang,2026-11-01,diterima,RS08,RS03,PS061,I21.9,RJ0202,,6,strata tidak sesuai
+RJ0204,K061,kompetensi,2026-10-18,dialihkan,1033285,RS01,PS061,I21.9,,alat tidak tersedia,,
+RJ0205,K061,kompetensi,2026-10-18,diterima,1033285,RS02,PS061,I21.9,RJ0204,,0,alat tidak tersedia
+RJ0206,K062,berjenjang,2026-07-13,diterima,1033116,RS18,PS062,P07.3,,,,
+RJ0207,K062,berjenjang,2026-07-17,diterima,RS18,RS17,PS062,P07.3,RJ0206,,4,strata tidak sesuai
+RJ0208,K062,kompetensi,2026-07-13,diterima,1033116,RS02,PS062,P07.3,,,,
+RJ0209,K063,berjenjang,2026-07-14,diterima,KL05,RS26,PS063,K80.2,,,,
+RJ0210,K063,kompetensi,2026-07-14,diterima,KL05,RS26,PS063,K80.2,,,,
+RJ0211,K064,berjenjang,2026-07-10,diterima,SDA06,RS16,PS064,O14.1,,,,
+RJ0212,K064,berjenjang,2026-07-11,diterima,RS16,RS13,PS064,O14.1,RJ0211,,1,strata tidak sesuai
+RJ0213,K064,kompetensi,2026-07-10,dialihkan,SDA06,RS08,PS064,O14.1,,dokter tidak tersedia,,
+RJ0214,K064,kompetensi,2026-07-10,dialihkan,SDA06,RS13,PS064,O14.1,RJ0213,alat tidak tersedia,0,dokter tidak tersedia
+RJ0215,K064,kompetensi,2026-07-10,diterima,SDA06,RS01,PS064,O14.1,RJ0214,,0,alat tidak tersedia
+RJ0216,K065,berjenjang,2026-09-21,diterima,1033336,RS11,PS065,C53.9,,,,
+RJ0217,K065,berjenjang,2026-09-30,diterima,RS11,RS08,PS065,C53.9,RJ0216,,9,strata tidak sesuai
+RJ0218,K065,berjenjang,2026-10-04,diterima,RS08,RS03,PS065,C53.9,RJ0217,,4,strata tidak sesuai
+RJ0219,K065,kompetensi,2026-09-21,diterima,1033336,RS02,PS065,C53.9,,,,
+RJ0220,K066,berjenjang,2026-07-31,diterima,1033129,RS18,PS066,N40,,,,
+RJ0221,K066,berjenjang,2026-08-04,diterima,RS18,RS17,PS066,N40,RJ0220,,4,strata tidak sesuai
+RJ0222,K066,kompetensi,2026-07-31,diterima,1033129,RS17,PS066,N40,,,,
+RJ0223,K067,berjenjang,2026-07-11,ditolak,1033248,RS21,PS067,I63.9,,alat tidak tersedia,,
+RJ0224,K067,berjenjang,2026-07-12,diterima,1033248,RS21,PS067,I63.9,RJ0223,,1,alat tidak tersedia
+RJ0225,K067,kompetensi,2026-07-11,diterima,1033248,RS22,PS067,I63.9,,,,
+RJ0226,K068,berjenjang,2026-10-03,ditolak,1033321,RS11,PS068,N40,,dokter tidak tersedia,,
+RJ0227,K068,berjenjang,2026-10-06,diterima,1033321,RS11,PS068,N40,RJ0226,,3,dokter tidak tersedia
+RJ0228,K068,berjenjang,2026-10-08,diterima,RS11,RS08,PS068,N40,RJ0227,,2,strata tidak sesuai
+RJ0229,K068,kompetensi,2026-10-03,diterima,1033321,RS01,PS068,N40,,,,
+RJ0230,K069,berjenjang,2026-09-18,diterima,1032468,RS26,PS069,K80.2,,,,
+RJ0231,K069,kompetensi,2026-09-18,diterima,1032468,RS26,PS069,K80.2,,,,
+RJ0232,K070,berjenjang,2026-08-14,diterima,1033283,RS11,PS070,N18.5,,,,
+RJ0233,K070,berjenjang,2026-08-20,diterima,RS11,RS08,PS070,N18.5,RJ0232,,6,strata tidak sesuai
+RJ0234,K070,kompetensi,2026-08-14,diterima,1033283,RS08,PS070,N18.5,,,,
+RJ0235,K071,berjenjang,2026-08-12,diterima,1032488,RS26,PS071,A91,,,,
+RJ0236,K071,kompetensi,2026-08-12,diterima,1032488,RS26,PS071,A91,,,,
+RJ0237,K072,berjenjang,2026-08-14,diterima,1033129,RS18,PS072,I50.0,,,,
+RJ0238,K072,berjenjang,2026-08-17,diterima,RS18,RS17,PS072,I50.0,RJ0237,,3,strata tidak sesuai
+RJ0239,K072,kompetensi,2026-08-14,diterima,1033129,RS17,PS072,I50.0,,,,
+RJ0240,K073,berjenjang,2026-08-24,diterima,1033244,RS21,PS073,A91,,,,
+RJ0241,K073,kompetensi,2026-08-24,diterima,1033244,RS21,PS073,A91,,,,
+RJ0242,K074,berjenjang,2026-07-05,dialihkan,SDA06,RS16,PS074,I50.0,,dokter tidak tersedia,,
+RJ0243,K074,berjenjang,2026-07-07,diterima,SDA06,RS16,PS074,I50.0,RJ0242,,2,dokter tidak tersedia
+RJ0244,K074,berjenjang,2026-07-10,diterima,RS16,RS13,PS074,I50.0,RJ0243,,3,strata tidak sesuai
+RJ0245,K074,kompetensi,2026-07-05,diterima,SDA06,RS08,PS074,I50.0,,,,
+RJ0246,K075,berjenjang,2026-09-26,diterima,1033131,RS19,PS075,K35.8,,,,
+RJ0247,K075,kompetensi,2026-09-26,diterima,1033131,RS19,PS075,K35.8,,,,
+RJ0248,K076,berjenjang,2026-09-02,diterima,1033114,RS18,PS076,E11.9,,,,
+RJ0249,K076,kompetensi,2026-09-02,diterima,1033114,RS17,PS076,E11.9,,,,
+RJ0250,K077,berjenjang,2026-10-24,diterima,SDA07,RS15,PS077,J18.0,,,,
+RJ0251,K077,kompetensi,2026-10-24,dialihkan,SDA07,RS12,PS077,J18.0,,dokter tidak tersedia,,
+RJ0252,K077,kompetensi,2026-10-24,diterima,SDA07,RS08,PS077,J18.0,RJ0251,,0,dokter tidak tersedia
+RJ0253,K078,berjenjang,2026-09-06,dialihkan,SDA03,RS16,PS078,I63.9,,alat tidak tersedia,,
+RJ0254,K078,berjenjang,2026-09-07,diterima,SDA03,RS16,PS078,I63.9,RJ0253,,1,alat tidak tersedia
+RJ0255,K078,berjenjang,2026-09-10,diterima,RS16,RS13,PS078,I63.9,RJ0254,,3,strata tidak sesuai
+RJ0256,K078,kompetensi,2026-09-06,diterima,SDA03,RS08,PS078,I63.9,,,,
+RJ0257,K079,berjenjang,2026-09-03,diterima,1033106,RS18,PS079,K35.8,,,,
+RJ0258,K079,kompetensi,2026-09-03,diterima,1033106,RS14,PS079,K35.8,,,,
+RJ0259,K080,berjenjang,2026-10-26,diterima,1033103,RS18,PS080,I20.0,,,,
+RJ0260,K080,berjenjang,2026-10-28,diterima,RS18,RS17,PS080,I20.0,RJ0259,,2,strata tidak sesuai
+RJ0261,K080,berjenjang,2026-11-04,diterima,RS17,RS02,PS080,I20.0,RJ0260,,7,strata tidak sesuai
+RJ0262,K080,kompetensi,2026-10-26,diterima,1033103,RS02,PS080,I20.0,,,,
+RJ0263,K081,berjenjang,2026-10-24,diterima,1033339,RS09,PS081,E11.9,,,,
+RJ0264,K081,kompetensi,2026-10-24,diterima,1033339,RS02,PS081,E11.9,,,,
+RJ0265,K082,berjenjang,2026-09-03,diterima,1033299,RS11,PS082,E11.5,,,,
+RJ0266,K082,kompetensi,2026-09-03,diterima,1033299,RS01,PS082,E11.5,,,,
+RJ0267,K083,berjenjang,2026-09-25,diterima,1032468,RS26,PS083,C20,,,,
+RJ0268,K083,berjenjang,2026-09-28,diterima,RS26,RS24,PS083,C20,RJ0267,,3,strata tidak sesuai
+RJ0269,K083,berjenjang,2026-10-05,diterima,RS24,RS20,PS083,C20,RJ0268,,7,strata tidak sesuai
+RJ0270,K083,kompetensi,2026-09-25,diterima,1032468,RS20,PS083,C20,,,,
+RJ0271,K084,berjenjang,2026-08-13,diterima,1033322,RS11,PS084,I20.0,,,,
+RJ0272,K084,berjenjang,2026-08-14,diterima,RS11,RS08,PS084,I20.0,RJ0271,,1,strata tidak sesuai
+RJ0273,K084,berjenjang,2026-08-16,ditolak,RS08,RS03,PS084,I20.0,RJ0272,kapasitas penuh,2,strata tidak sesuai
+RJ0274,K084,berjenjang,2026-08-18,diterima,RS08,RS03,PS084,I20.0,RJ0273,,2,kapasitas penuh
+RJ0275,K084,kompetensi,2026-08-13,diterima,1033322,RS01,PS084,I20.0,,,,
+RJ0276,K085,berjenjang,2026-07-30,diterima,SDA02,RS16,PS085,K80.2,,,,
+RJ0277,K085,kompetensi,2026-07-30,diterima,SDA02,RS13,PS085,K80.2,,,,
+RJ0278,K086,berjenjang,2026-08-29,diterima,KL03,RS18,PS086,E11.9,,,,
+RJ0279,K086,kompetensi,2026-08-29,diterima,KL03,RS17,PS086,E11.9,,,,
+RJ0280,K087,berjenjang,2026-09-19,diterima,1032474,RS26,PS087,C53.9,,,,
+RJ0281,K087,berjenjang,2026-09-26,diterima,RS26,RS24,PS087,C53.9,RJ0280,,7,strata tidak sesuai
+RJ0282,K087,berjenjang,2026-10-03,diterima,RS24,RS20,PS087,C53.9,RJ0281,,7,strata tidak sesuai
+RJ0283,K087,kompetensi,2026-09-19,diterima,1032474,RS20,PS087,C53.9,,,,
+RJ0284,K088,berjenjang,2026-09-23,diterima,1033322,RS11,PS088,N20.0,,,,
+RJ0285,K088,berjenjang,2026-09-27,diterima,RS11,RS08,PS088,N20.0,RJ0284,,4,strata tidak sesuai
+RJ0286,K088,kompetensi,2026-09-23,diterima,1033322,RS01,PS088,N20.0,,,,
+RJ0287,K089,berjenjang,2026-09-16,diterima,SDA08,RS16,PS089,I20.0,,,,
+RJ0288,K089,berjenjang,2026-09-18,diterima,RS16,RS13,PS089,I20.0,RJ0287,,2,strata tidak sesuai
+RJ0289,K089,berjenjang,2026-09-19,diterima,RS13,RS03,PS089,I20.0,RJ0288,,1,strata tidak sesuai
+RJ0290,K089,kompetensi,2026-09-16,diterima,SDA08,RS01,PS089,I20.0,,,,
+RJ0291,K090,berjenjang,2026-08-25,diterima,1033123,RS18,PS090,N40,,,,
+RJ0292,K090,berjenjang,2026-08-29,diterima,RS18,RS17,PS090,N40,RJ0291,,4,strata tidak sesuai
+RJ0293,K090,kompetensi,2026-08-25,diterima,1033123,RS17,PS090,N40,,,,
+RJ0294,K091,berjenjang,2026-07-24,diterima,1033114,RS18,PS091,N18.5,,,,
+RJ0295,K091,berjenjang,2026-07-28,diterima,RS18,RS17,PS091,N18.5,RJ0294,,4,strata tidak sesuai
+RJ0296,K091,kompetensi,2026-07-24,diterima,1033114,RS17,PS091,N18.5,,,,
+RJ0297,K092,berjenjang,2026-09-28,diterima,1033103,RS18,PS092,K35.8,,,,
+RJ0298,K092,kompetensi,2026-09-28,diterima,1033103,RS14,PS092,K35.8,,,,
+RJ0299,K093,berjenjang,2026-07-09,diterima,KL05,RS26,PS093,N40,,,,
+RJ0300,K093,berjenjang,2026-07-16,diterima,RS26,RS24,PS093,N40,RJ0299,,7,strata tidak sesuai
+RJ0301,K093,kompetensi,2026-07-09,dialihkan,KL05,RS20,PS093,N40,,alat tidak tersedia,,
+RJ0302,K093,kompetensi,2026-07-09,diterima,KL05,RS21,PS093,N40,RJ0301,,0,alat tidak tersedia
+RJ0303,K094,berjenjang,2026-08-23,diterima,1033110,RS19,PS094,K80.2,,,,
+RJ0304,K094,kompetensi,2026-08-23,diterima,1033110,RS19,PS094,K80.2,,,,
+RJ0305,K095,berjenjang,2026-10-14,diterima,1033123,RS18,PS095,I21.9,,,,
+RJ0306,K095,berjenjang,2026-10-18,diterima,RS18,RS17,PS095,I21.9,RJ0305,,4,strata tidak sesuai
+RJ0307,K095,berjenjang,2026-10-25,diterima,RS17,RS02,PS095,I21.9,RJ0306,,7,strata tidak sesuai
+RJ0308,K095,kompetensi,2026-10-14,diterima,1033123,RS02,PS095,I21.9,,,,
+RJ0309,K096,berjenjang,2026-07-14,diterima,1032464,RS26,PS096,K74.6,,,,
+RJ0310,K096,kompetensi,2026-07-14,diterima,1032464,RS26,PS096,K74.6,,,,
+RJ0311,K097,berjenjang,2026-10-01,diterima,1032487,RS26,PS097,N20.0,,,,
+RJ0312,K097,berjenjang,2026-10-06,diterima,RS26,RS24,PS097,N20.0,RJ0311,,5,strata tidak sesuai
+RJ0313,K097,kompetensi,2026-10-01,diterima,1032487,RS20,PS097,N20.0,,,,
+RJ0314,K098,berjenjang,2026-07-20,diterima,1033106,RS18,PS098,J18.0,,,,
+RJ0315,K098,kompetensi,2026-07-20,diterima,1033106,RS14,PS098,J18.0,,,,
+RJ0316,K099,berjenjang,2026-09-30,diterima,1033283,RS11,PS099,N18.5,,,,
+RJ0317,K099,berjenjang,2026-10-01,diterima,RS11,RS08,PS099,N18.5,RJ0316,,1,strata tidak sesuai
+RJ0318,K099,kompetensi,2026-09-30,diterima,1033283,RS08,PS099,N18.5,,,,
+RJ0319,K100,berjenjang,2026-10-14,diterima,1033317,RS11,PS100,O14.1,,,,
+RJ0320,K100,berjenjang,2026-10-19,diterima,RS11,RS08,PS100,O14.1,RJ0319,,5,strata tidak sesuai
+RJ0321,K100,kompetensi,2026-10-14,diterima,1033317,RS01,PS100,O14.1,,,,
+RJ0322,K101,berjenjang,2026-10-08,diterima,1033309,RS11,PS101,O44.1,,,,
+RJ0323,K101,berjenjang,2026-10-13,diterima,RS11,RS08,PS101,O44.1,RJ0322,,5,strata tidak sesuai
+RJ0324,K101,berjenjang,2026-10-14,diterima,RS08,RS03,PS101,O44.1,RJ0323,,1,strata tidak sesuai
+RJ0325,K101,kompetensi,2026-10-08,diterima,1033309,RS01,PS101,O44.1,,,,
+RJ0326,K102,berjenjang,2026-09-15,diterima,SDA08,RS14,PS102,K80.2,,,,
+RJ0327,K102,kompetensi,2026-09-15,diterima,SDA08,RS14,PS102,K80.2,,,,
+RJ0328,K103,berjenjang,2026-10-04,diterima,KL02,RS15,PS103,K80.2,,,,
+RJ0329,K103,kompetensi,2026-10-04,diterima,KL02,RS08,PS103,K80.2,,,,
+RJ0330,K104,berjenjang,2026-07-12,diterima,1033299,RS11,PS104,E11.5,,,,
+RJ0331,K104,kompetensi,2026-07-12,diterima,1033299,RS01,PS104,E11.5,,,,
+RJ0332,K105,berjenjang,2026-09-07,diterima,SDA03,RS16,PS105,I61.9,,,,
+RJ0333,K105,berjenjang,2026-09-14,diterima,RS16,RS13,PS105,I61.9,RJ0332,,7,strata tidak sesuai
+RJ0334,K105,berjenjang,2026-09-17,diterima,RS13,RS03,PS105,I61.9,RJ0333,,3,strata tidak sesuai
+RJ0335,K105,kompetensi,2026-09-07,diterima,SDA03,RS01,PS105,I61.9,,,,
+RJ0336,K106,berjenjang,2026-08-12,diterima,1032474,RS26,PS106,N18.5,,,,
+RJ0337,K106,berjenjang,2026-08-20,diterima,RS26,RS24,PS106,N18.5,RJ0336,,8,strata tidak sesuai
+RJ0338,K106,kompetensi,2026-08-12,diterima,1032474,RS20,PS106,N18.5,,,,
+RJ0339,K107,berjenjang,2026-10-02,diterima,SDA06,RS16,PS107,I63.9,,,,
+RJ0340,K107,berjenjang,2026-10-05,diterima,RS16,RS13,PS107,I63.9,RJ0339,,3,strata tidak sesuai
+RJ0341,K107,kompetensi,2026-10-02,diterima,SDA06,RS08,PS107,I63.9,,,,
+RJ0342,K108,berjenjang,2026-07-31,diterima,SDA04,RS14,PS108,K40.9,,,,
+RJ0343,K108,kompetensi,2026-07-31,diterima,SDA04,RS14,PS108,K40.9,,,,
+RJ0344,K109,berjenjang,2026-10-21,diterima,1033131,RS19,PS109,E11.5,,,,
+RJ0345,K109,kompetensi,2026-10-21,diterima,1033131,RS19,PS109,E11.5,,,,
+RJ0346,K110,berjenjang,2026-08-18,diterima,1032482,RS26,PS110,J18.0,,,,
+RJ0347,K110,kompetensi,2026-08-18,diterima,1032482,RS26,PS110,J18.0,,,,
+RJ0348,K111,berjenjang,2026-09-27,diterima,1033131,RS18,PS111,I21.9,,,,
+RJ0349,K111,berjenjang,2026-09-29,dialihkan,RS18,RS17,PS111,I21.9,RJ0348,alat tidak tersedia,2,strata tidak sesuai
+RJ0350,K111,berjenjang,2026-10-02,diterima,RS18,RS17,PS111,I21.9,RJ0349,,3,alat tidak tersedia
+RJ0351,K111,berjenjang,2026-10-07,dialihkan,RS17,RS02,PS111,I21.9,RJ0350,kapasitas penuh,5,strata tidak sesuai
+RJ0352,K111,berjenjang,2026-10-08,diterima,RS17,RS02,PS111,I21.9,RJ0351,,1,kapasitas penuh
+RJ0353,K111,kompetensi,2026-09-27,dialihkan,1033131,RS02,PS111,I21.9,,kapasitas penuh,,
+RJ0354,K111,kompetensi,2026-09-27,diterima,1033131,RS01,PS111,I21.9,RJ0353,,0,kapasitas penuh
+RJ0355,K112,berjenjang,2026-09-04,diterima,1033321,RS11,PS112,I63.9,,,,
+RJ0356,K112,berjenjang,2026-09-06,diterima,RS11,RS08,PS112,I63.9,RJ0355,,2,strata tidak sesuai
+RJ0357,K112,kompetensi,2026-09-04,diterima,1033321,RS01,PS112,I63.9,,,,
+RJ0358,K113,berjenjang,2026-08-21,diterima,1033339,RS09,PS113,E11.9,,,,
+RJ0359,K113,kompetensi,2026-08-21,diterima,1033339,RS02,PS113,E11.9,,,,
+RJ0360,K114,berjenjang,2026-08-05,diterima,KL04,RS23,PS114,I61.9,,,,
+RJ0361,K114,berjenjang,2026-08-14,diterima,RS23,RS22,PS114,I61.9,RJ0360,,9,strata tidak sesuai
+RJ0362,K114,berjenjang,2026-08-17,diterima,RS22,RS20,PS114,I61.9,RJ0361,,3,strata tidak sesuai
+RJ0363,K114,kompetensi,2026-08-05,diterima,KL04,RS20,PS114,I61.9,,,,
+RJ0364,K115,berjenjang,2026-09-17,diterima,1033112,RS18,PS115,I20.0,,,,
+RJ0365,K115,berjenjang,2026-09-20,diterima,RS18,RS17,PS115,I20.0,RJ0364,,3,strata tidak sesuai
+RJ0366,K115,berjenjang,2026-09-24,dialihkan,RS17,RS02,PS115,I20.0,RJ0365,kapasitas penuh,4,strata tidak sesuai
+RJ0367,K115,berjenjang,2026-09-25,diterima,RS17,RS02,PS115,I20.0,RJ0366,,1,kapasitas penuh
+RJ0368,K115,kompetensi,2026-09-17,diterima,1033112,RS02,PS115,I20.0,,,,
+RJ0369,K116,berjenjang,2026-07-20,diterima,1032481,RS26,PS116,C50.9,,,,
+RJ0370,K116,berjenjang,2026-07-21,diterima,RS26,RS24,PS116,C50.9,RJ0369,,1,strata tidak sesuai
+RJ0371,K116,berjenjang,2026-07-23,diterima,RS24,RS20,PS116,C50.9,RJ0370,,2,strata tidak sesuai
+RJ0372,K116,kompetensi,2026-07-20,diterima,1032481,RS20,PS116,C50.9,,,,
+RJ0373,K117,berjenjang,2026-07-15,diterima,1033309,RS11,PS117,I50.0,,,,
+RJ0374,K117,berjenjang,2026-07-20,diterima,RS11,RS08,PS117,I50.0,RJ0373,,5,strata tidak sesuai
+RJ0375,K117,kompetensi,2026-07-15,diterima,1033309,RS08,PS117,I50.0,,,,
+RJ0376,K118,berjenjang,2026-10-19,diterima,1033114,RS18,PS118,I50.0,,,,
+RJ0377,K118,berjenjang,2026-10-25,diterima,RS18,RS17,PS118,I50.0,RJ0376,,6,strata tidak sesuai
+RJ0378,K118,kompetensi,2026-10-19,diterima,1033114,RS17,PS118,I50.0,,,,
+RJ0379,K119,berjenjang,2026-07-04,diterima,1032477,RS26,PS119,N18.5,,,,
+RJ0380,K119,berjenjang,2026-07-09,diterima,RS26,RS24,PS119,N18.5,RJ0379,,5,strata tidak sesuai
+RJ0381,K119,kompetensi,2026-07-04,diterima,1032477,RS20,PS119,N18.5,,,,
+RJ0382,K120,berjenjang,2026-09-24,diterima,1033309,RS11,PS120,O14.1,,,,
+RJ0383,K120,berjenjang,2026-10-01,diterima,RS11,RS08,PS120,O14.1,RJ0382,,7,strata tidak sesuai
+RJ0384,K120,kompetensi,2026-09-24,diterima,1033309,RS08,PS120,O14.1,,,,
+RJ0385,K121,berjenjang,2026-08-16,diterima,1033283,RS11,PS121,C50.9,,,,
+RJ0386,K121,berjenjang,2026-08-22,diterima,RS11,RS08,PS121,C50.9,RJ0385,,6,strata tidak sesuai
+RJ0387,K121,berjenjang,2026-08-28,diterima,RS08,RS03,PS121,C50.9,RJ0386,,6,strata tidak sesuai
+RJ0388,K121,kompetensi,2026-08-16,diterima,1033283,RS01,PS121,C50.9,,,,
+RJ0389,K122,berjenjang,2026-09-22,diterima,1033131,RS19,PS122,K74.6,,,,
+RJ0390,K122,kompetensi,2026-09-22,diterima,1033131,RS19,PS122,K74.6,,,,
+RJ0391,K123,berjenjang,2026-09-07,diterima,1033307,RS11,PS123,I63.9,,,,
+RJ0392,K123,berjenjang,2026-09-09,diterima,RS11,RS08,PS123,I63.9,RJ0391,,2,strata tidak sesuai
+RJ0393,K123,kompetensi,2026-09-07,dialihkan,1033307,RS02,PS123,I63.9,,kapasitas penuh,,
+RJ0394,K123,kompetensi,2026-09-07,diterima,1033307,RS06,PS123,I63.9,RJ0393,,0,kapasitas penuh
+RJ0395,K124,berjenjang,2026-07-25,diterima,SDA06,RS16,PS124,N18.5,,,,
+RJ0396,K124,berjenjang,2026-08-02,diterima,RS16,RS13,PS124,N18.5,RJ0395,,8,strata tidak sesuai
+RJ0397,K124,kompetensi,2026-07-25,diterima,SDA06,RS08,PS124,N18.5,,,,
+RJ0398,K125,berjenjang,2026-07-21,diterima,1033321,RS11,PS125,N20.0,,,,
+RJ0399,K125,berjenjang,2026-07-29,diterima,RS11,RS08,PS125,N20.0,RJ0398,,8,strata tidak sesuai
+RJ0400,K125,kompetensi,2026-07-21,diterima,1033321,RS01,PS125,N20.0,,,,
+RJ0401,K126,berjenjang,2026-10-02,diterima,1033317,RS09,PS126,K80.2,,,,
+RJ0402,K126,kompetensi,2026-10-02,diterima,1033317,RS01,PS126,K80.2,,,,
+RJ0403,K127,berjenjang,2026-10-18,diterima,1033285,RS11,PS127,P07.3,,,,
+RJ0404,K127,berjenjang,2026-10-22,diterima,RS11,RS08,PS127,P07.3,RJ0403,,4,strata tidak sesuai
+RJ0405,K127,kompetensi,2026-10-18,diterima,1033285,RS08,PS127,P07.3,,,,
+RJ0406,K128,berjenjang,2026-09-24,diterima,1032493,RS26,PS128,N18.5,,,,
+RJ0407,K128,berjenjang,2026-09-25,diterima,RS26,RS24,PS128,N18.5,RJ0406,,1,strata tidak sesuai
+RJ0408,K128,kompetensi,2026-09-24,diterima,1032493,RS20,PS128,N18.5,,,,
+RJ0409,K129,berjenjang,2026-08-07,diterima,1032487,RS26,PS129,C53.9,,,,
+RJ0410,K129,berjenjang,2026-08-08,dialihkan,RS26,RS24,PS129,C53.9,RJ0409,kapasitas penuh,1,strata tidak sesuai
+RJ0411,K129,berjenjang,2026-08-09,diterima,RS26,RS24,PS129,C53.9,RJ0410,,1,kapasitas penuh
+RJ0412,K129,berjenjang,2026-08-13,diterima,RS24,RS20,PS129,C53.9,RJ0411,,4,strata tidak sesuai
+RJ0413,K129,kompetensi,2026-08-07,diterima,1032487,RS20,PS129,C53.9,,,,
+RJ0414,K130,berjenjang,2026-07-29,diterima,1033327,RS11,PS130,I21.9,,,,
+RJ0415,K130,berjenjang,2026-08-04,diterima,RS11,RS08,PS130,I21.9,RJ0414,,6,strata tidak sesuai
+RJ0416,K130,berjenjang,2026-08-10,diterima,RS08,RS03,PS130,I21.9,RJ0415,,6,strata tidak sesuai
+RJ0417,K130,kompetensi,2026-07-29,diterima,1033327,RS02,PS130,I21.9,,,,
+RJ0418,K131,berjenjang,2026-10-24,diterima,1033112,RS18,PS131,I20.0,,,,
+RJ0419,K131,berjenjang,2026-11-01,diterima,RS18,RS17,PS131,I20.0,RJ0418,,8,strata tidak sesuai
+RJ0420,K131,berjenjang,2026-11-09,diterima,RS17,RS02,PS131,I20.0,RJ0419,,8,strata tidak sesuai
+RJ0421,K131,kompetensi,2026-10-24,diterima,1033112,RS02,PS131,I20.0,,,,
+RJ0422,K132,berjenjang,2026-08-10,diterima,SDA07,RS15,PS132,K40.9,,,,
+RJ0423,K132,kompetensi,2026-08-10,diterima,SDA07,RS12,PS132,K40.9,,,,
+RJ0424,K133,berjenjang,2026-09-10,diterima,1032484,RS26,PS133,A91,,,,
+RJ0425,K133,kompetensi,2026-09-10,diterima,1032484,RS26,PS133,A91,,,,
+RJ0426,K134,berjenjang,2026-10-17,diterima,1033317,RS09,PS134,J18.0,,,,
+RJ0427,K134,kompetensi,2026-10-17,diterima,1033317,RS01,PS134,J18.0,,,,
+RJ0428,K135,berjenjang,2026-08-09,diterima,SDA03,RS16,PS135,O44.1,,,,
+RJ0429,K135,berjenjang,2026-08-16,diterima,RS16,RS13,PS135,O44.1,RJ0428,,7,strata tidak sesuai
+RJ0430,K135,kompetensi,2026-08-09,diterima,SDA03,RS13,PS135,O44.1,,,,
+RJ0431,K136,berjenjang,2026-09-06,diterima,1033322,RS11,PS136,I63.9,,,,
+RJ0432,K136,berjenjang,2026-09-14,diterima,RS11,RS08,PS136,I63.9,RJ0431,,8,strata tidak sesuai
+RJ0433,K136,kompetensi,2026-09-06,diterima,1033322,RS01,PS136,I63.9,,,,
+RJ0434,K137,berjenjang,2026-09-30,diterima,SDA02,RS16,PS137,K74.6,,,,
+RJ0435,K137,kompetensi,2026-09-30,diterima,SDA02,RS13,PS137,K74.6,,,,
+RJ0436,K138,berjenjang,2026-08-19,diterima,1033327,RS09,PS138,J18.0,,,,
+RJ0437,K138,kompetensi,2026-08-19,diterima,1033327,RS09,PS138,J18.0,,,,
+RJ0438,K139,berjenjang,2026-07-12,diterima,1033248,RS23,PS139,C34.9,,,,
+RJ0439,K139,berjenjang,2026-07-19,diterima,RS23,RS22,PS139,C34.9,RJ0438,,7,strata tidak sesuai
+RJ0440,K139,berjenjang,2026-07-24,diterima,RS22,RS20,PS139,C34.9,RJ0439,,5,strata tidak sesuai
+RJ0441,K139,kompetensi,2026-07-12,diterima,1033248,RS20,PS139,C34.9,,,,
+RJ0442,K140,berjenjang,2026-09-07,diterima,1032468,RS26,PS140,K80.2,,,,
+RJ0443,K140,kompetensi,2026-09-07,diterima,1032468,RS26,PS140,K80.2,,,,
+RJ0444,K141,berjenjang,2026-08-29,diterima,1033339,RS11,PS141,C20,,,,
+RJ0445,K141,berjenjang,2026-09-07,diterima,RS11,RS08,PS141,C20,RJ0444,,9,strata tidak sesuai
+RJ0446,K141,berjenjang,2026-09-16,dialihkan,RS08,RS03,PS141,C20,RJ0445,kapasitas penuh,9,strata tidak sesuai
+RJ0447,K141,berjenjang,2026-09-18,diterima,RS08,RS03,PS141,C20,RJ0446,,2,kapasitas penuh
+RJ0448,K141,kompetensi,2026-08-29,diterima,1033339,RS02,PS141,C20,,,,
+RJ0449,K142,berjenjang,2026-08-27,diterima,1033106,RS18,PS142,K40.9,,,,
+RJ0450,K142,kompetensi,2026-08-27,diterima,1033106,RS14,PS142,K40.9,,,,
+RJ0451,K143,berjenjang,2026-07-25,diterima,1032468,RS26,PS143,K74.6,,,,
+RJ0452,K143,kompetensi,2026-07-25,diterima,1032468,RS26,PS143,K74.6,,,,
+RJ0453,K144,berjenjang,2026-09-04,diterima,1033112,RS18,PS144,E11.5,,,,
+RJ0454,K144,kompetensi,2026-09-04,dialihkan,1033112,RS17,PS144,E11.5,,alat tidak tersedia,,
+RJ0455,K144,kompetensi,2026-09-04,diterima,1033112,RS14,PS144,E11.5,RJ0454,,0,alat tidak tersedia
+RJ0456,K145,berjenjang,2026-07-17,diterima,SDA04,RS16,PS145,I20.0,,,,
+RJ0457,K145,berjenjang,2026-07-23,diterima,RS16,RS13,PS145,I20.0,RJ0456,,6,strata tidak sesuai
+RJ0458,K145,berjenjang,2026-07-30,diterima,RS13,RS03,PS145,I20.0,RJ0457,,7,strata tidak sesuai
+RJ0459,K145,kompetensi,2026-07-17,diterima,SDA04,RS01,PS145,I20.0,,,,
+RJ0460,K146,berjenjang,2026-09-10,diterima,1032481,RS26,PS146,O14.1,,,,
+RJ0461,K146,berjenjang,2026-09-13,diterima,RS26,RS24,PS146,O14.1,RJ0460,,3,strata tidak sesuai
+RJ0462,K146,kompetensi,2026-09-10,diterima,1032481,RS20,PS146,O14.1,,,,
+RJ0463,K147,berjenjang,2026-07-26,diterima,1033336,RS11,PS147,I63.9,,,,
+RJ0464,K147,berjenjang,2026-08-04,diterima,RS11,RS08,PS147,I63.9,RJ0463,,9,strata tidak sesuai
+RJ0465,K147,kompetensi,2026-07-26,diterima,1033336,RS02,PS147,I63.9,,,,
+RJ0466,K148,berjenjang,2026-07-17,diterima,1033131,RS19,PS148,E11.9,,,,
+RJ0467,K148,kompetensi,2026-07-17,diterima,1033131,RS19,PS148,E11.9,,,,
+RJ0468,K149,berjenjang,2026-08-27,diterima,1033305,RS10,PS149,C53.9,,,,
+RJ0469,K149,berjenjang,2026-08-28,diterima,RS10,RS08,PS149,C53.9,RJ0468,,1,strata tidak sesuai
+RJ0470,K149,berjenjang,2026-08-30,diterima,RS08,RS03,PS149,C53.9,RJ0469,,2,strata tidak sesuai
+RJ0471,K149,kompetensi,2026-08-27,diterima,1033305,RS01,PS149,C53.9,,,,
+RJ0472,K150,berjenjang,2026-09-11,diterima,1032464,RS25,PS150,J18.0,,,,
+RJ0473,K150,kompetensi,2026-09-11,diterima,1032464,RS25,PS150,J18.0,,,,
+RJ0474,K151,berjenjang,2026-08-21,diterima,1032492,RS26,PS151,C53.9,,,,
+RJ0475,K151,berjenjang,2026-08-29,dialihkan,RS26,RS24,PS151,C53.9,RJ0474,kapasitas penuh,8,strata tidak sesuai
+RJ0476,K151,berjenjang,2026-09-01,diterima,RS26,RS24,PS151,C53.9,RJ0475,,3,kapasitas penuh
+RJ0477,K151,berjenjang,2026-09-05,diterima,RS24,RS20,PS151,C53.9,RJ0476,,4,strata tidak sesuai
+RJ0478,K151,kompetensi,2026-08-21,diterima,1032492,RS20,PS151,C53.9,,,,
+RJ0479,K152,berjenjang,2026-07-05,diterima,SDA03,RS16,PS152,I21.9,,,,
+RJ0480,K152,berjenjang,2026-07-08,diterima,RS16,RS13,PS152,I21.9,RJ0479,,3,strata tidak sesuai
+RJ0481,K152,berjenjang,2026-07-13,diterima,RS13,RS03,PS152,I21.9,RJ0480,,5,strata tidak sesuai
+RJ0482,K152,kompetensi,2026-07-05,diterima,SDA03,RS01,PS152,I21.9,,,,
+RJ0483,K153,berjenjang,2026-10-06,diterima,1032488,RS26,PS153,N20.0,,,,
+RJ0484,K153,berjenjang,2026-10-14,diterima,RS26,RS24,PS153,N20.0,RJ0483,,8,strata tidak sesuai
+RJ0485,K153,kompetensi,2026-10-06,diterima,1032488,RS20,PS153,N20.0,,,,
+RJ0486,K154,berjenjang,2026-08-13,diterima,1033283,RS11,PS154,I61.9,,,,
+RJ0487,K154,berjenjang,2026-08-15,diterima,RS11,RS08,PS154,I61.9,RJ0486,,2,strata tidak sesuai
+RJ0488,K154,berjenjang,2026-08-20,dialihkan,RS08,RS03,PS154,I61.9,RJ0487,kapasitas penuh,5,strata tidak sesuai
+RJ0489,K154,berjenjang,2026-08-22,diterima,RS08,RS03,PS154,I61.9,RJ0488,,2,kapasitas penuh
+RJ0490,K154,kompetensi,2026-08-13,diterima,1033283,RS01,PS154,I61.9,,,,
+RJ0491,K155,berjenjang,2026-07-08,diterima,1033317,RS09,PS155,G45.9,,,,
+RJ0492,K155,kompetensi,2026-07-08,diterima,1033317,RS01,PS155,G45.9,,,,
+RJ0493,K156,berjenjang,2026-09-06,diterima,1033317,RS11,PS156,C53.9,,,,
+RJ0494,K156,berjenjang,2026-09-11,diterima,RS11,RS08,PS156,C53.9,RJ0493,,5,strata tidak sesuai
+RJ0495,K156,berjenjang,2026-09-15,diterima,RS08,RS03,PS156,C53.9,RJ0494,,4,strata tidak sesuai
+RJ0496,K156,kompetensi,2026-09-06,diterima,1033317,RS01,PS156,C53.9,,,,
+RJ0497,K157,berjenjang,2026-09-27,diterima,1033123,RS18,PS157,N20.0,,,,
+RJ0498,K157,berjenjang,2026-09-28,diterima,RS18,RS17,PS157,N20.0,RJ0497,,1,strata tidak sesuai
+RJ0499,K157,kompetensi,2026-09-27,diterima,1033123,RS17,PS157,N20.0,,,,
+RJ0500,K158,berjenjang,2026-10-19,diterima,1033283,RS11,PS158,I21.9,,,,
+RJ0501,K158,berjenjang,2026-10-26,diterima,RS11,RS08,PS158,I21.9,RJ0500,,7,strata tidak sesuai
+RJ0502,K158,berjenjang,2026-11-01,dialihkan,RS08,RS03,PS158,I21.9,RJ0501,kapasitas penuh,6,strata tidak sesuai
+RJ0503,K158,berjenjang,2026-11-03,diterima,RS08,RS03,PS158,I21.9,RJ0502,,2,kapasitas penuh
+RJ0504,K158,kompetensi,2026-10-19,diterima,1033283,RS01,PS158,I21.9,,,,
+RJ0505,K159,berjenjang,2026-10-23,diterima,1033317,RS11,PS159,I63.9,,,,
+RJ0506,K159,berjenjang,2026-10-31,diterima,RS11,RS08,PS159,I63.9,RJ0505,,8,strata tidak sesuai
+RJ0507,K159,kompetensi,2026-10-23,diterima,1033317,RS01,PS159,I63.9,,,,
+RJ0508,K160,berjenjang,2026-08-31,diterima,1032484,RS26,PS160,K80.2,,,,
+RJ0509,K160,kompetensi,2026-08-31,diterima,1032484,RS26,PS160,K80.2,,,,
+RJ0510,K161,berjenjang,2026-07-03,diterima,SDA07,RS15,PS161,G45.9,,,,
+RJ0511,K161,kompetensi,2026-07-03,diterima,SDA07,RS12,PS161,G45.9,,,,
+RJ0512,K162,berjenjang,2026-08-01,diterima,KL05,RS26,PS162,O14.1,,,,
+RJ0513,K162,berjenjang,2026-08-09,diterima,RS26,RS24,PS162,O14.1,RJ0512,,8,strata tidak sesuai
+RJ0514,K162,kompetensi,2026-08-01,diterima,KL05,RS20,PS162,O14.1,,,,
+RJ0515,K163,berjenjang,2026-10-21,diterima,1032491,RS26,PS163,N40,,,,
+RJ0516,K163,berjenjang,2026-10-23,diterima,RS26,RS24,PS163,N40,RJ0515,,2,strata tidak sesuai
+RJ0517,K163,kompetensi,2026-10-21,diterima,1032491,RS20,PS163,N40,,,,
+RJ0518,K164,berjenjang,2026-09-22,diterima,SDA06,RS16,PS164,P07.3,,,,
+RJ0519,K164,berjenjang,2026-09-29,diterima,RS16,RS13,PS164,P07.3,RJ0518,,7,strata tidak sesuai
+RJ0520,K164,kompetensi,2026-09-22,diterima,SDA06,RS08,PS164,P07.3,,,,
+RJ0521,K165,berjenjang,2026-10-12,dialihkan,1033299,RS11,PS165,J18.0,,dokter tidak tersedia,,
+RJ0522,K165,berjenjang,2026-10-15,diterima,1033299,RS11,PS165,J18.0,RJ0521,,3,dokter tidak tersedia
+RJ0523,K165,kompetensi,2026-10-12,diterima,1033299,RS01,PS165,J18.0,,,,
+RJ0524,K166,berjenjang,2026-09-24,diterima,SDA02,RS16,PS166,N20.0,,,,
+RJ0525,K166,berjenjang,2026-09-26,diterima,RS16,RS13,PS166,N20.0,RJ0524,,2,strata tidak sesuai
+RJ0526,K166,kompetensi,2026-09-24,diterima,SDA02,RS13,PS166,N20.0,,,,
+RJ0527,K167,berjenjang,2026-07-13,diterima,SDA06,RS16,PS167,I21.9,,,,
+RJ0528,K167,berjenjang,2026-07-14,diterima,RS16,RS13,PS167,I21.9,RJ0527,,1,strata tidak sesuai
+RJ0529,K167,berjenjang,2026-07-22,diterima,RS13,RS03,PS167,I21.9,RJ0528,,8,strata tidak sesuai
+RJ0530,K167,kompetensi,2026-07-13,diterima,SDA06,RS01,PS167,I21.9,,,,
+RJ0531,K168,berjenjang,2026-10-25,diterima,1032474,RS26,PS168,I63.9,,,,
+RJ0532,K168,berjenjang,2026-10-29,diterima,RS26,RS24,PS168,I63.9,RJ0531,,4,strata tidak sesuai
+RJ0533,K168,kompetensi,2026-10-25,diterima,1032474,RS20,PS168,I63.9,,,,
+RJ0534,K169,berjenjang,2026-07-01,dialihkan,1033285,RS11,PS169,A91,,alat tidak tersedia,,
+RJ0535,K169,berjenjang,2026-07-02,diterima,1033285,RS11,PS169,A91,RJ0534,,1,alat tidak tersedia
+RJ0536,K169,kompetensi,2026-07-01,diterima,1033285,RS08,PS169,A91,,,,
+RJ0537,K170,berjenjang,2026-07-21,dialihkan,1033327,RS09,PS170,I48,,alat tidak tersedia,,
+RJ0538,K170,berjenjang,2026-07-24,diterima,1033327,RS09,PS170,I48,RJ0537,,3,alat tidak tersedia
+RJ0539,K170,berjenjang,2026-07-28,dialihkan,RS09,RS07,PS170,I48,RJ0538,kapasitas penuh,4,strata tidak sesuai
+RJ0540,K170,berjenjang,2026-07-30,diterima,RS09,RS07,PS170,I48,RJ0539,,2,kapasitas penuh
+RJ0541,K170,kompetensi,2026-07-21,dialihkan,1033327,RS02,PS170,I48,,kapasitas penuh,,
+RJ0542,K170,kompetensi,2026-07-21,diterima,1033327,RS07,PS170,I48,RJ0541,,0,kapasitas penuh
+RJ0543,K171,berjenjang,2026-08-29,diterima,1033106,RS18,PS171,N40,,,,
+RJ0544,K171,berjenjang,2026-09-05,diterima,RS18,RS17,PS171,N40,RJ0543,,7,strata tidak sesuai
+RJ0545,K171,kompetensi,2026-08-29,diterima,1033106,RS08,PS171,N40,,,,
+RJ0546,K172,berjenjang,2026-09-06,diterima,1033331,RS09,PS172,C20,,,,
+RJ0547,K172,berjenjang,2026-09-13,diterima,RS09,RS07,PS172,C20,RJ0546,,7,strata tidak sesuai
+RJ0548,K172,berjenjang,2026-09-20,diterima,RS07,RS01,PS172,C20,RJ0547,,7,strata tidak sesuai
+RJ0549,K172,kompetensi,2026-09-06,diterima,1033331,RS02,PS172,C20,,,,
+RJ0550,K173,berjenjang,2026-09-09,diterima,1033285,RS11,PS173,I21.9,,,,
+RJ0551,K173,berjenjang,2026-09-11,diterima,RS11,RS08,PS173,I21.9,RJ0550,,2,strata tidak sesuai
+RJ0552,K173,berjenjang,2026-09-13,diterima,RS08,RS03,PS173,I21.9,RJ0551,,2,strata tidak sesuai
+RJ0553,K173,kompetensi,2026-09-09,diterima,1033285,RS01,PS173,I21.9,,,,
+RJ0554,K174,berjenjang,2026-07-16,ditolak,1033317,RS11,PS174,C50.9,,dokter tidak tersedia,,
+RJ0555,K174,berjenjang,2026-07-18,diterima,1033317,RS11,PS174,C50.9,RJ0554,,2,dokter tidak tersedia
+RJ0556,K174,berjenjang,2026-07-23,diterima,RS11,RS08,PS174,C50.9,RJ0555,,5,strata tidak sesuai
+RJ0557,K174,berjenjang,2026-08-01,diterima,RS08,RS03,PS174,C50.9,RJ0556,,9,strata tidak sesuai
+RJ0558,K174,kompetensi,2026-07-16,dialihkan,1033317,RS01,PS174,C50.9,,alat tidak tersedia,,
+RJ0559,K174,kompetensi,2026-07-16,diterima,1033317,RS02,PS174,C50.9,RJ0558,,0,alat tidak tersedia
+RJ0560,K175,berjenjang,2026-09-27,diterima,SDA06,RS16,PS175,I21.9,,,,
+RJ0561,K175,berjenjang,2026-10-02,diterima,RS16,RS13,PS175,I21.9,RJ0560,,5,strata tidak sesuai
+RJ0562,K175,berjenjang,2026-10-09,diterima,RS13,RS03,PS175,I21.9,RJ0561,,7,strata tidak sesuai
+RJ0563,K175,kompetensi,2026-09-27,diterima,SDA06,RS01,PS175,I21.9,,,,
+RJ0564,K176,berjenjang,2026-10-22,diterima,1033103,RS18,PS176,A91,,,,
+RJ0565,K176,kompetensi,2026-10-22,diterima,1033103,RS14,PS176,A91,,,,
+RJ0566,K177,berjenjang,2026-08-05,diterima,1032482,RS26,PS177,C50.9,,,,
+RJ0567,K177,berjenjang,2026-08-08,diterima,RS26,RS24,PS177,C50.9,RJ0566,,3,strata tidak sesuai
+RJ0568,K177,berjenjang,2026-08-17,diterima,RS24,RS20,PS177,C50.9,RJ0567,,9,strata tidak sesuai
+RJ0569,K177,kompetensi,2026-08-05,dialihkan,1032482,RS20,PS177,C50.9,,alat tidak tersedia,,
+RJ0570,K177,kompetensi,2026-08-05,diterima,1032482,RS01,PS177,C50.9,RJ0569,,0,alat tidak tersedia
+RJ0571,K178,berjenjang,2026-07-04,diterima,1033110,RS19,PS178,E11.5,,,,
+RJ0572,K178,kompetensi,2026-07-04,diterima,1033110,RS19,PS178,E11.5,,,,
+RJ0573,K179,berjenjang,2026-07-09,diterima,1032473,RS26,PS179,O44.1,,,,
+RJ0574,K179,berjenjang,2026-07-13,diterima,RS26,RS24,PS179,O44.1,RJ0573,,4,strata tidak sesuai
+RJ0575,K179,berjenjang,2026-07-21,diterima,RS24,RS20,PS179,O44.1,RJ0574,,8,strata tidak sesuai
+RJ0576,K179,kompetensi,2026-07-09,diterima,1032473,RS20,PS179,O44.1,,,,
+RJ0577,K180,berjenjang,2026-08-24,diterima,1033254,RS21,PS180,N20.0,,,,
+RJ0578,K180,kompetensi,2026-08-24,diterima,1033254,RS22,PS180,N20.0,,,,
+RJ0579,K181,berjenjang,2026-08-10,diterima,1033106,RS18,PS181,I63.9,,,,
+RJ0580,K181,berjenjang,2026-08-19,diterima,RS18,RS17,PS181,I63.9,RJ0579,,9,strata tidak sesuai
+RJ0581,K181,kompetensi,2026-08-10,diterima,1033106,RS08,PS181,I63.9,,,,
+RJ0582,K182,berjenjang,2026-10-04,diterima,1033307,RS10,PS182,K80.2,,,,
+RJ0583,K182,kompetensi,2026-10-04,diterima,1033307,RS10,PS182,K80.2,,,,
+RJ0584,K183,berjenjang,2026-08-30,diterima,SDA05,RS16,PS183,I61.9,,,,
+RJ0585,K183,berjenjang,2026-09-06,diterima,RS16,RS13,PS183,I61.9,RJ0584,,7,strata tidak sesuai
+RJ0586,K183,berjenjang,2026-09-13,diterima,RS13,RS03,PS183,I61.9,RJ0585,,7,strata tidak sesuai
+RJ0587,K183,kompetensi,2026-08-30,diterima,SDA05,RS02,PS183,I61.9,,,,
+RJ0588,K184,berjenjang,2026-09-20,diterima,1032468,RS26,PS184,E11.5,,,,
+RJ0589,K184,kompetensi,2026-09-20,diterima,1032468,RS26,PS184,E11.5,,,,
+RJ0590,K185,berjenjang,2026-10-21,diterima,KL03,RS18,PS185,O14.1,,,,
+RJ0591,K185,berjenjang,2026-10-23,diterima,RS18,RS17,PS185,O14.1,RJ0590,,2,strata tidak sesuai
+RJ0592,K185,kompetensi,2026-10-21,dialihkan,KL03,RS17,PS185,O14.1,,alat tidak tersedia,,
+RJ0593,K185,kompetensi,2026-10-21,diterima,KL03,RS02,PS185,O14.1,RJ0592,,0,alat tidak tersedia
+RJ0594,K186,berjenjang,2026-07-09,diterima,SDA07,RS16,PS186,O14.1,,,,
+RJ0595,K186,berjenjang,2026-07-14,diterima,RS16,RS13,PS186,O14.1,RJ0594,,5,strata tidak sesuai
+RJ0596,K186,kompetensi,2026-07-09,diterima,SDA07,RS08,PS186,O14.1,,,,
+RJ0597,K187,berjenjang,2026-08-24,diterima,1032484,RS26,PS187,E11.5,,,,
+RJ0598,K187,kompetensi,2026-08-24,diterima,1032484,RS26,PS187,E11.5,,,,
+RJ0599,K188,berjenjang,2026-08-19,diterima,SDA06,RS16,PS188,I50.0,,,,
+RJ0600,K188,berjenjang,2026-08-24,diterima,RS16,RS13,PS188,I50.0,RJ0599,,5,strata tidak sesuai
+RJ0601,K188,kompetensi,2026-08-19,diterima,SDA06,RS08,PS188,I50.0,,,,
+RJ0602,K189,berjenjang,2026-08-26,diterima,1032492,RS26,PS189,N18.5,,,,
+RJ0603,K189,berjenjang,2026-08-28,diterima,RS26,RS24,PS189,N18.5,RJ0602,,2,strata tidak sesuai
+RJ0604,K189,kompetensi,2026-08-26,diterima,1032492,RS20,PS189,N18.5,,,,
+RJ0605,K190,berjenjang,2026-10-11,diterima,1033327,RS11,PS190,I20.0,,,,
+RJ0606,K190,berjenjang,2026-10-16,ditolak,RS11,RS08,PS190,I20.0,RJ0605,dokter tidak tersedia,5,strata tidak sesuai
+RJ0607,K190,berjenjang,2026-10-18,diterima,RS11,RS08,PS190,I20.0,RJ0606,,2,dokter tidak tersedia
+RJ0608,K190,berjenjang,2026-10-22,diterima,RS08,RS03,PS190,I20.0,RJ0607,,4,strata tidak sesuai
+RJ0609,K190,kompetensi,2026-10-11,diterima,1033327,RS02,PS190,I20.0,,,,
+RJ0610,K191,berjenjang,2026-08-31,diterima,SDA05,RS16,PS191,K74.6,,,,
+RJ0611,K191,kompetensi,2026-08-31,diterima,SDA05,RS13,PS191,K74.6,,,,
+RJ0612,K192,berjenjang,2026-08-06,diterima,KL03,RS18,PS192,A91,,,,
+RJ0613,K192,kompetensi,2026-08-06,diterima,KL03,RS17,PS192,A91,,,,
+RJ0614,K193,berjenjang,2026-09-13,dialihkan,SDA05,RS16,PS193,C53.9,,alat tidak tersedia,,
+RJ0615,K193,berjenjang,2026-09-15,diterima,SDA05,RS16,PS193,C53.9,RJ0614,,2,alat tidak tersedia
+RJ0616,K193,berjenjang,2026-09-17,diterima,RS16,RS13,PS193,C53.9,RJ0615,,2,strata tidak sesuai
+RJ0617,K193,berjenjang,2026-09-25,diterima,RS13,RS03,PS193,C53.9,RJ0616,,8,strata tidak sesuai
+RJ0618,K193,kompetensi,2026-09-13,diterima,SDA05,RS02,PS193,C53.9,,,,
+RJ0619,K194,berjenjang,2026-10-04,diterima,1033303,RS10,PS194,J18.0,,,,
+RJ0620,K194,kompetensi,2026-10-04,diterima,1033303,RS10,PS194,J18.0,,,,
+RJ0621,K195,berjenjang,2026-08-05,diterima,1032464,RS25,PS195,E11.9,,,,
+RJ0622,K195,kompetensi,2026-08-05,diterima,1032464,RS25,PS195,E11.9,,,,
+RJ0623,K196,berjenjang,2026-09-02,diterima,1033583,RS21,PS196,N20.0,,,,
+RJ0624,K196,kompetensi,2026-09-02,diterima,1033583,RS22,PS196,N20.0,,,,
+RJ0625,K197,berjenjang,2026-09-05,diterima,1032482,RS26,PS197,E11.9,,,,
+RJ0626,K197,kompetensi,2026-09-05,diterima,1032482,RS26,PS197,E11.9,,,,
+RJ0627,K198,berjenjang,2026-10-21,diterima,1033103,RS18,PS198,C34.9,,,,
+RJ0628,K198,berjenjang,2026-10-24,diterima,RS18,RS17,PS198,C34.9,RJ0627,,3,strata tidak sesuai
+RJ0629,K198,berjenjang,2026-10-26,dialihkan,RS17,RS02,PS198,C34.9,RJ0628,kapasitas penuh,2,strata tidak sesuai
+RJ0630,K198,berjenjang,2026-10-28,diterima,RS17,RS02,PS198,C34.9,RJ0629,,2,kapasitas penuh
+RJ0631,K198,kompetensi,2026-10-21,diterima,1033103,RS02,PS198,C34.9,,,,
+RJ0632,K199,berjenjang,2026-10-07,diterima,1032484,RS26,PS199,I50.0,,,,
+RJ0633,K199,berjenjang,2026-10-16,diterima,RS26,RS24,PS199,I50.0,RJ0632,,9,strata tidak sesuai
+RJ0634,K199,kompetensi,2026-10-07,diterima,1032484,RS20,PS199,I50.0,,,,
+RJ0635,K200,berjenjang,2026-07-22,diterima,1032477,RS26,PS200,I63.9,,,,
+RJ0636,K200,berjenjang,2026-07-24,diterima,RS26,RS24,PS200,I63.9,RJ0635,,2,strata tidak sesuai
+RJ0637,K200,kompetensi,2026-07-22,diterima,1032477,RS20,PS200,I63.9,,,,

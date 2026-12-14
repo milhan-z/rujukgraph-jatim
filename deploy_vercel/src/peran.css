@@ -1,0 +1,32 @@
+/* Tambahan untuk susunan per peran: pintu masuk di beranda dan panel "Lihat cara graph menjawab". */
+.peran-daftar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
+.peran-daftar li { display: grid; gap: 8px; align-content: start; padding-top: 18px; border-top: 4px solid var(--biru); }
+.peran-daftar li:nth-child(2) { border-top-color: var(--hijau); }
+.peran-daftar li:nth-child(3) { border-top-color: var(--biru-tua); }
+.peran-daftar svg { color: var(--biru-tua); }
+.peran-daftar .tombol { justify-self: start; margin-top: 6px; }
+
+.anggota-kueri { font-size: 14px; color: var(--teks-2); margin-top: 4px; }
+.kueri.ringkas { padding-bottom: 0; border-bottom: 0; gap: 14px; }
+.kueri.ringkas .pertanyaan { font-size: 16px; }
+.kueri.ringkas .jawaban p { font-size: 17px; }
+.catatan-panel { font-size: 15px; color: var(--teks); }
+.balik-daftar { display: grid; gap: 10px; }
+.balik-layar { border: 1px solid var(--garis-kuat); border-left: 4px solid var(--biru); border-radius: 6px; background: #fff; }
+.balik-layar > summary { cursor: pointer; padding: 12px 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
+.balik-layar[open] > summary { border-bottom: 1px solid var(--garis); background: var(--isian); }
+.balik-judul { font-weight: 700; color: var(--biru-tua); display: inline-flex; gap: 10px; align-items: baseline; }
+.balik-anggota { font-size: 14px; color: var(--teks-2); }
+.balik-isi { padding: 16px; display: grid; gap: 14px; }
+.kueri-sel { white-space: nowrap; }
+.kueri-sel a + a { margin-left: 10px; }
+.daftar-tanya { border-bottom: 1px solid var(--garis); padding-bottom: 18px; }
+.daftar-tanya ol { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 32px; }
+.daftar-tanya a { display: inline-flex; gap: 10px; align-items: baseline; font-weight: 600; }
+
+@media (max-width: 1000px) {
+  .peran-daftar { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 520px) {
+  .daftar-tanya ol { grid-template-columns: 1fr; }
+}

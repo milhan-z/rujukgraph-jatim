@@ -1,0 +1,26 @@
+icd10,nama,layanan,level_min,kegawatan,bobot
+I20.0,Angina tidak stabil,Jantung,3,tinggi,4
+I21.9,Infark miokard akut,Jantung,3,tinggi,4
+I50.0,Gagal jantung kongestif,Jantung,2,sedang,6
+I48,Fibrilasi atrium,Jantung,2,sedang,3
+I63.9,Stroke iskemik,Stroke,2,tinggi,6
+I61.9,Perdarahan intraserebral,Stroke,3,tinggi,3
+G45.9,Transient ischaemic attack,Stroke,1,sedang,2
+C50.9,Kanker payudara,Kanker,3,sedang,5
+C53.9,Kanker serviks,Kanker,3,sedang,4
+C34.9,Kanker paru,Kanker,3,sedang,3
+C20,Kanker rektum,Kanker,3,sedang,3
+N18.5,Penyakit ginjal kronis stadium 5,Uronefrologi,2,tinggi,6
+N20.0,Batu ginjal,Uronefrologi,2,sedang,4
+N40,Hiperplasia prostat,Uronefrologi,2,rendah,3
+O14.1,Preeklamsia berat,KIA,2,tinggi,4
+O44.1,Plasenta previa dengan perdarahan,KIA,3,tinggi,2
+P07.3,Bayi prematur,KIA,2,tinggi,3
+K35.8,Apendisitis akut,Bedah Umum,1,tinggi,4
+K40.9,Hernia inguinalis,Bedah Umum,1,rendah,4
+K80.2,Batu empedu,Bedah Umum,2,sedang,3
+E11.9,Diabetes melitus tipe 2 tanpa komplikasi,Penyakit Dalam,1,rendah,6
+E11.5,Diabetes melitus tipe 2 dengan komplikasi vaskular,Penyakit Dalam,2,sedang,5
+K74.6,Sirosis hati,Penyakit Dalam,2,sedang,3
+J18.0,Bronkopneumonia,Anak,1,sedang,5
+A91,Demam berdarah dengue,Anak,1,tinggi,5

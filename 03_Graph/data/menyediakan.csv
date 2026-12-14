@@ -1,0 +1,216 @@
+rs,layanan,level,sumber_data,antre_menit,kuota_harian
+RS01,Jantung,4,target Kepmenkes 1277/2024,157,12
+RS01,Stroke,4,target Kepmenkes 1277/2024,152,12
+RS01,Kanker,4,target Kepmenkes 1277/2024,167,12
+RS01,Uronefrologi,4,target Kepmenkes 1277/2024,154,12
+RS01,KIA,4,target Kepmenkes 1277/2024,168,12
+RS01,Bedah Umum,4,asumsi dari kelas,167,12
+RS01,Penyakit Dalam,4,asumsi dari kelas,157,12
+RS01,Anak,4,asumsi dari kelas,168,12
+RS02,Jantung,3,target Kepmenkes 1277/2024,171,10
+RS02,Stroke,3,target Kepmenkes 1277/2024,170,10
+RS02,Kanker,3,target Kepmenkes 1277/2024,172,10
+RS02,Uronefrologi,3,target Kepmenkes 1277/2024,166,10
+RS02,KIA,3,target Kepmenkes 1277/2024,165,10
+RS02,Bedah Umum,4,asumsi dari kelas,170,12
+RS02,Penyakit Dalam,4,asumsi dari kelas,170,12
+RS02,Anak,4,asumsi dari kelas,182,12
+RS03,Jantung,3,asumsi dari kelas,178,10
+RS03,Stroke,3,asumsi dari kelas,191,10
+RS03,Kanker,3,asumsi dari kelas,181,10
+RS03,Uronefrologi,3,asumsi dari kelas,192,10
+RS03,KIA,3,asumsi dari kelas,179,10
+RS03,Bedah Umum,4,asumsi dari kelas,194,12
+RS03,Penyakit Dalam,4,asumsi dari kelas,186,12
+RS03,Anak,4,asumsi dari kelas,190,12
+RS04,Jantung,3,asumsi dari kelas,178,10
+RS04,Stroke,3,asumsi dari kelas,194,10
+RS04,Kanker,3,asumsi dari kelas,182,10
+RS04,Uronefrologi,3,asumsi dari kelas,197,10
+RS04,KIA,3,asumsi dari kelas,189,10
+RS04,Bedah Umum,4,asumsi dari kelas,198,12
+RS04,Penyakit Dalam,4,asumsi dari kelas,182,12
+RS04,Anak,4,asumsi dari kelas,182,12
+RS05,Jantung,2,target Kepmenkes 1277/2024,195,6
+RS05,Stroke,2,target Kepmenkes 1277/2024,189,6
+RS05,Kanker,2,target Kepmenkes 1277/2024,181,6
+RS05,Uronefrologi,2,target Kepmenkes 1277/2024,188,6
+RS05,KIA,2,target Kepmenkes 1277/2024,175,6
+RS05,Bedah Umum,3,asumsi dari kelas,180,8
+RS05,Penyakit Dalam,3,asumsi dari kelas,189,8
+RS05,Anak,3,asumsi dari kelas,189,8
+RS06,Jantung,2,asumsi dari kelas,171,6
+RS06,Stroke,2,asumsi dari kelas,171,6
+RS06,Kanker,2,asumsi dari kelas,170,6
+RS06,Uronefrologi,2,asumsi dari kelas,168,6
+RS06,KIA,2,asumsi dari kelas,175,6
+RS06,Bedah Umum,3,asumsi dari kelas,173,8
+RS06,Penyakit Dalam,3,asumsi dari kelas,172,8
+RS06,Anak,3,asumsi dari kelas,172,8
+RS07,Jantung,2,asumsi dari kelas,166,6
+RS07,Stroke,2,asumsi dari kelas,179,6
+RS07,Kanker,2,asumsi dari kelas,182,6
+RS07,Uronefrologi,2,asumsi dari kelas,173,6
+RS07,KIA,2,asumsi dari kelas,175,6
+RS07,Bedah Umum,3,asumsi dari kelas,171,8
+RS07,Penyakit Dalam,3,asumsi dari kelas,169,8
+RS07,Anak,3,asumsi dari kelas,169,8
+RS08,Jantung,2,asumsi dari kelas,153,6
+RS08,Stroke,2,asumsi dari kelas,146,6
+RS08,Kanker,2,asumsi dari kelas,146,6
+RS08,Uronefrologi,2,asumsi dari kelas,138,6
+RS08,KIA,2,asumsi dari kelas,136,6
+RS08,Bedah Umum,3,asumsi dari kelas,143,8
+RS08,Penyakit Dalam,3,asumsi dari kelas,150,8
+RS08,Anak,3,asumsi dari kelas,149,8
+RS09,Jantung,1,asumsi dari kelas,133,2
+RS09,Stroke,1,asumsi dari kelas,130,2
+RS09,Kanker,1,asumsi dari kelas,130,2
+RS09,Uronefrologi,1,asumsi dari kelas,141,2
+RS09,KIA,1,asumsi dari kelas,132,2
+RS09,Bedah Umum,2,asumsi dari kelas,127,3
+RS09,Penyakit Dalam,2,asumsi dari kelas,140,3
+RS09,Anak,2,asumsi dari kelas,140,3
+RS10,Jantung,1,asumsi dari kelas,145,2
+RS10,Stroke,1,asumsi dari kelas,142,2
+RS10,Kanker,1,asumsi dari kelas,138,2
+RS10,Uronefrologi,1,asumsi dari kelas,146,2
+RS10,KIA,1,asumsi dari kelas,151,2
+RS10,Bedah Umum,2,asumsi dari kelas,134,3
+RS10,Penyakit Dalam,2,asumsi dari kelas,147,3
+RS10,Anak,2,asumsi dari kelas,143,3
+RS11,Jantung,1,asumsi dari kelas,158,2
+RS11,Stroke,1,asumsi dari kelas,162,2
+RS11,Kanker,1,asumsi dari kelas,152,2
+RS11,Uronefrologi,1,asumsi dari kelas,152,2
+RS11,KIA,1,asumsi dari kelas,153,2
+RS11,Bedah Umum,2,asumsi dari kelas,160,3
+RS11,Penyakit Dalam,2,asumsi dari kelas,158,3
+RS11,Anak,2,asumsi dari kelas,167,3
+RS12,Jantung,1,asumsi dari kelas,160,2
+RS12,Stroke,1,asumsi dari kelas,153,2
+RS12,Kanker,1,asumsi dari kelas,148,2
+RS12,Uronefrologi,1,asumsi dari kelas,148,2
+RS12,KIA,1,asumsi dari kelas,149,2
+RS12,Bedah Umum,2,asumsi dari kelas,151,3
+RS12,Penyakit Dalam,2,asumsi dari kelas,149,3
+RS12,Anak,2,asumsi dari kelas,143,3
+RS13,Jantung,2,target Kepmenkes 1277/2024,162,6
+RS13,Stroke,2,target Kepmenkes 1277/2024,175,6
+RS13,Kanker,2,target Kepmenkes 1277/2024,159,6
+RS13,Uronefrologi,2,target Kepmenkes 1277/2024,173,6
+RS13,KIA,3,target Kepmenkes 1277/2024,159,8
+RS13,Bedah Umum,3,asumsi dari kelas,159,8
+RS13,Penyakit Dalam,3,asumsi dari kelas,173,8
+RS13,Anak,3,asumsi dari kelas,160,8
+RS14,Jantung,1,asumsi dari kelas,142,2
+RS14,Stroke,1,asumsi dari kelas,145,2
+RS14,Kanker,1,asumsi dari kelas,145,2
+RS14,Uronefrologi,1,asumsi dari kelas,129,2
+RS14,KIA,1,asumsi dari kelas,145,2
+RS14,Bedah Umum,2,asumsi dari kelas,142,3
+RS14,Penyakit Dalam,2,asumsi dari kelas,143,3
+RS14,Anak,2,asumsi dari kelas,137,3
+RS15,Jantung,1,asumsi dari kelas,139,2
+RS15,Stroke,1,asumsi dari kelas,148,2
+RS15,Kanker,1,asumsi dari kelas,156,2
+RS15,Uronefrologi,1,asumsi dari kelas,139,2
+RS15,KIA,1,asumsi dari kelas,155,2
+RS15,Bedah Umum,2,asumsi dari kelas,153,3
+RS15,Penyakit Dalam,2,asumsi dari kelas,144,3
+RS15,Anak,2,asumsi dari kelas,158,3
+RS16,Jantung,1,asumsi dari kelas,152,2
+RS16,Stroke,1,asumsi dari kelas,149,2
+RS16,Kanker,1,asumsi dari kelas,134,2
+RS16,Uronefrologi,1,asumsi dari kelas,143,2
+RS16,KIA,1,asumsi dari kelas,145,2
+RS16,Bedah Umum,2,asumsi dari kelas,150,3
+RS16,Penyakit Dalam,2,asumsi dari kelas,148,3
+RS16,Anak,2,asumsi dari kelas,134,3
+RS17,Jantung,2,target Kepmenkes 1277/2024,168,6
+RS17,Stroke,2,target Kepmenkes 1277/2024,169,6
+RS17,Kanker,2,target Kepmenkes 1277/2024,181,6
+RS17,Uronefrologi,2,target Kepmenkes 1277/2024,162,6
+RS17,KIA,2,target Kepmenkes 1277/2024,178,6
+RS17,Bedah Umum,3,asumsi dari kelas,166,8
+RS17,Penyakit Dalam,3,asumsi dari kelas,164,8
+RS17,Anak,3,asumsi dari kelas,180,8
+RS18,Jantung,1,asumsi dari kelas,146,2
+RS18,Stroke,1,asumsi dari kelas,151,2
+RS18,Kanker,1,asumsi dari kelas,151,2
+RS18,Uronefrologi,1,asumsi dari kelas,164,2
+RS18,KIA,1,asumsi dari kelas,145,2
+RS18,Bedah Umum,2,asumsi dari kelas,160,3
+RS18,Penyakit Dalam,2,asumsi dari kelas,146,3
+RS18,Anak,2,asumsi dari kelas,157,3
+RS19,Jantung,1,asumsi dari kelas,127,2
+RS19,Stroke,1,asumsi dari kelas,117,2
+RS19,Kanker,1,asumsi dari kelas,118,2
+RS19,Uronefrologi,1,asumsi dari kelas,134,2
+RS19,KIA,1,asumsi dari kelas,117,2
+RS19,Bedah Umum,2,asumsi dari kelas,119,3
+RS19,Penyakit Dalam,2,asumsi dari kelas,129,3
+RS19,Anak,2,asumsi dari kelas,132,3
+RS20,Jantung,3,target Kepmenkes 1277/2024,167,10
+RS20,Stroke,3,target Kepmenkes 1277/2024,160,10
+RS20,Kanker,3,target Kepmenkes 1277/2024,177,10
+RS20,Uronefrologi,4,target Kepmenkes 1277/2024,171,12
+RS20,KIA,4,target Kepmenkes 1277/2024,170,12
+RS20,Bedah Umum,4,asumsi dari kelas,163,12
+RS20,Penyakit Dalam,4,asumsi dari kelas,180,12
+RS20,Anak,4,asumsi dari kelas,180,12
+RS21,Jantung,2,target Kepmenkes 1277/2024,123,3
+RS21,Stroke,2,target Kepmenkes 1277/2024,126,3
+RS21,Kanker,2,target Kepmenkes 1277/2024,123,3
+RS21,Uronefrologi,2,target Kepmenkes 1277/2024,131,3
+RS21,KIA,2,target Kepmenkes 1277/2024,130,3
+RS21,Bedah Umum,2,asumsi dari kelas,139,3
+RS21,Penyakit Dalam,2,asumsi dari kelas,132,3
+RS21,Anak,2,asumsi dari kelas,123,3
+RS22,Jantung,2,asumsi dari kelas,153,6
+RS22,Stroke,2,asumsi dari kelas,155,6
+RS22,Kanker,2,asumsi dari kelas,157,6
+RS22,Uronefrologi,2,asumsi dari kelas,161,6
+RS22,KIA,2,asumsi dari kelas,171,6
+RS22,Bedah Umum,3,asumsi dari kelas,167,8
+RS22,Penyakit Dalam,3,asumsi dari kelas,154,8
+RS22,Anak,3,asumsi dari kelas,153,8
+RS23,Jantung,1,asumsi dari kelas,132,2
+RS23,Stroke,1,asumsi dari kelas,139,2
+RS23,Kanker,1,asumsi dari kelas,140,2
+RS23,Uronefrologi,1,asumsi dari kelas,135,2
+RS23,KIA,1,asumsi dari kelas,134,2
+RS23,Bedah Umum,2,asumsi dari kelas,137,3
+RS23,Penyakit Dalam,2,asumsi dari kelas,134,3
+RS23,Anak,2,asumsi dari kelas,131,3
+RS24,Jantung,2,target Kepmenkes 1277/2024,191,8
+RS24,Stroke,2,target Kepmenkes 1277/2024,174,8
+RS24,Kanker,2,target Kepmenkes 1277/2024,187,8
+RS24,Uronefrologi,2,target Kepmenkes 1277/2024,174,8
+RS24,KIA,2,target Kepmenkes 1277/2024,194,8
+RS24,Bedah Umum,4,asumsi dari kelas,189,12
+RS24,Penyakit Dalam,4,asumsi dari kelas,191,12
+RS24,Anak,4,asumsi dari kelas,183,12
+RS25,Stroke,1,asumsi dari kelas,152,2
+RS25,KIA,1,asumsi dari kelas,147,2
+RS25,Bedah Umum,1,asumsi dari kelas,158,2
+RS25,Penyakit Dalam,1,asumsi dari kelas,165,2
+RS25,Anak,1,asumsi dari kelas,159,2
+RS26,Jantung,1,asumsi dari kelas,150,2
+RS26,Stroke,1,asumsi dari kelas,155,2
+RS26,Kanker,1,asumsi dari kelas,160,2
+RS26,Uronefrologi,1,asumsi dari kelas,146,2
+RS26,KIA,1,asumsi dari kelas,151,2
+RS26,Bedah Umum,2,asumsi dari kelas,160,3
+RS26,Penyakit Dalam,2,asumsi dari kelas,154,3
+RS26,Anak,2,asumsi dari kelas,162,3
+RS27,Stroke,1,asumsi dari kelas,138,2
+RS27,KIA,1,asumsi dari kelas,148,2
+RS27,Bedah Umum,1,asumsi dari kelas,130,2
+RS27,Penyakit Dalam,1,asumsi dari kelas,138,2
+RS27,Anak,1,asumsi dari kelas,142,2
+RS28,Stroke,1,asumsi dari kelas,135,2
+RS28,KIA,1,asumsi dari kelas,127,2
+RS28,Bedah Umum,1,asumsi dari kelas,132,2
+RS28,Penyakit Dalam,1,asumsi dari kelas,126,2
+RS28,Anak,1,asumsi dari kelas,137,2

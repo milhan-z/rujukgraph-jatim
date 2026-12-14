@@ -2,7 +2,7 @@
 
 Final Project Rekayasa Sistem Berbasis Pengetahuan (RSBP) 2026, Kelompok 9, Teknik Informatika ITS.
 
-Simulasi rujukan JKN **berjenjang vs berbasis kompetensi** di lima kab/kota Jawa Timur memakai graph database Neo4j. Web live: https://rujukgraph-jatim.vercel.app
+Simulasi rujukan JKN **berjenjang vs berbasis kompetensi** di lima kab/kota Jawa Timur memakai graph database Neo4j. Web live: https://rujukgraph-jatim.vercel.app (deploy otomatis dari branch `main`, folder `deploy_vercel/`)
 
 | Anggota | NRP | Kueri vital |
 |---|---|---|

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react'
-import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { Home, Stethoscope, Network, Hospital, Landmark, Database } from 'lucide-react'
 import Beranda from './pages/Beranda.jsx'
 import { Memuat } from './components/Umum.jsx'
@@ -84,9 +84,6 @@ export default function App() {
         </Routes>
         </Suspense>
       </main>
-      <footer className="kaki">
-        <p>Simulasi akademik Kelompok 9 RSBP, Teknik Informatika ITS 2026. Bukan layanan resmi BPJS Kesehatan dan bukan alat keputusan klinis. Sebagian data sintetis; asal tiap data ada di halaman <Link to="/data">Sistem</Link>. Kedelapan kueri vital juga dikumpulkan di <Link to="/kebijakan">kueri per anggota</Link>.</p>
-      </footer>
     </>
   )
 }

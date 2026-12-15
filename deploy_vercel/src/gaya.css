@@ -72,8 +72,6 @@ code { font-family: var(--mono); font-size: .88em; background: var(--isian); pad
 .kepala-halaman p { margin-top: 10px; max-width: 68ch; color: var(--teks-2); font-size: 17px; }
 .isi { max-width: var(--lebar); margin: 0 auto; padding: 32px 28px 72px; display: grid; gap: 44px; }
 .isi > *, .bagian > *, .kueri > *, .dua-kolom > * { min-width: 0; }
-.kaki { border-top: 1px solid var(--garis); }
-.kaki p { max-width: var(--lebar); margin: 0 auto; padding: 20px 28px 28px; color: var(--teks-2); font-size: 14px; }
 
 /* ---------- bagian dan teks ---------- */
 .bagian { display: grid; gap: 16px; min-width: 0; }

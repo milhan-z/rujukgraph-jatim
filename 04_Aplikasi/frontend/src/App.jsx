@@ -22,13 +22,18 @@ export const MENU = [
   { ke: '/data', label: 'Sistem', ikon: Database },
 ]
 
-export function TandaMerek({ ukuran = 30 }) {
-  // Tanda RujukGraph: tangga rujukan yang berakhir di titik hijau (RS yang tepat).
+export function TandaMerek({ ukuran = 34 }) {
+  // Tanda RujukGraph: tangga biru = rujukan berjenjang, lengkung hijau = rujukan
+  // langsung dari puskesmas ke RS yang kompetensinya cukup (titik hijau bertanda +).
   return (
-    <svg width={ukuran} height={ukuran} viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="6" fill="#fff" />
-      <path d="M9 30v-7h7v-7h7V9" stroke="#0066B3" strokeWidth="3.6" fill="none" strokeLinecap="square" strokeLinejoin="miter" />
-      <circle cx="29" cy="28" r="5" fill="#00A859" />
+    <svg width={ukuran} height={ukuran} viewBox="0 0 48 48" aria-hidden="true">
+      <rect width="48" height="48" rx="13" fill="#fff" />
+      <rect x="3" y="3" width="42" height="42" rx="11" fill="#fff" stroke="#0066B3" strokeWidth="3.4" />
+      <path d="M17 38V32.5H23.5V26.5H30V20.5H36.5V38Z" fill="#0066B3" />
+      <path d="M11.5 35C11.5 21.5 18 14 28.5 13" fill="none" stroke="#00A859" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="11.5" cy="36" r="3.4" fill="#0066B3" />
+      <circle cx="35" cy="13" r="6.6" fill="#00A859" stroke="#fff" strokeWidth="2" />
+      <path d="M35 9.7v6.6M31.7 13h6.6" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" />
     </svg>
   )
 }
@@ -55,7 +60,7 @@ export default function App() {
       <a href="#isi-utama" className="lewati">Langsung ke isi</a>
       <div className="atas">
         <div className="atas-isi">
-          <a className="merek" href="/"><TandaMerek />RujukGraph Jatim</a>
+          <a className="merek" href="/" aria-label="RujukGraph Jatim, ke beranda"><TandaMerek /><span>Rujuk<span className="merek-graph">Graph</span><span className="merek-daerah">Jatim</span></span></a>
           <nav className="navigasi" aria-label="Menu utama">
             {MENU.map(({ ke, label, ikon: Ikon }) => (
               <NavLink key={ke} to={ke} end={ke === '/'}><Ikon size={20} strokeWidth={2} aria-hidden="true" />{label}</NavLink>

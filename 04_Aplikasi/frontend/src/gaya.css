@@ -59,6 +59,8 @@ code { font-family: var(--mono); font-size: .88em; background: var(--isian); pad
 .atas-isi { max-width: var(--lebar); margin: 0 auto; padding: 0 28px; display: flex; align-items: stretch; gap: 32px; min-height: 64px; }
 .merek { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; font-size: 17px; letter-spacing: -.01em; white-space: nowrap; }
 .merek svg { flex: none; }
+.merek-graph { color: #b9ecd0; }
+.merek-daerah { margin-left: 6px; font-weight: 500; color: #dbeaf7; }
 .navigasi { display: flex; gap: 4px; margin-left: auto; }
 .navigasi a { display: flex; align-items: center; gap: 8px; padding: 0 12px; color: #d6e7f6; text-decoration: none; font-weight: 600; font-size: 15px; border-bottom: 4px solid transparent; border-top: 4px solid transparent; }
 .navigasi a svg { display: none; }

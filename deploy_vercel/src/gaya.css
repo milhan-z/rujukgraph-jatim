@@ -334,7 +334,6 @@ table.banding td:first-child { width: 28%; }
   .kepala-halaman > div { padding: 24px 18px 20px; }
   .kepala-halaman p { font-size: 15.5px; }
   .isi { padding: 24px 18px 110px; gap: 36px; }
-  .kaki p { padding: 16px 18px 96px; }
   .form-baris { grid-template-columns: 1fr; }
   .form-baris .tombol { width: 100%; }
   .lead, .jawaban p { font-size: 17px; }
